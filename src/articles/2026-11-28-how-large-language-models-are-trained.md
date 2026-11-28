@@ -1,6 +1,6 @@
 ---
 title: "How large language models are trained, in plain language"
-date: 2026-11-27T05:56:18Z
+date: 2026-11-28T15:58:32Z
 author: "Ararat Ovsepian"
 category: Models
 section: featured
