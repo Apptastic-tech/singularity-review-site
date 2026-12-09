@@ -16,6 +16,8 @@
   {% if site.legacyHosts and site.legacyHosts.length %}<script>(function(l,h,t){if(h.indexOf(l.hostname)>-1&&l.hostname!==t.replace(/^https?:\/\//,"")){l.replace(t+l.pathname+l.search+l.hash)}})(location,{{ site.legacyHosts | dump | safe }},{{ site.url | dump | safe }})</script>{% endif %}
   <title>{{ pageTitle }}</title>
   {% if site.adsense.verificationMeta or site.adsense.client %}<meta name="google-adsense-account" content="{{ site.adsense.verificationMeta or site.adsense.client }}">{% else %}<!-- AdSense verification meta placeholder: set site.adsense.verificationMeta or client after approval. -->{% endif %}
+  {% if site.adsense.verificationMeta and not site.adsense.client and not site.adsense.preview %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});window.srGoogleConsentInitialized=true;(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;window.addEventListener('sr:consent',function(e){var d=e.detail||{},m=d.marketing?'granted':'denied';gtag('consent','update',{ad_storage:m,ad_user_data:m,ad_personalization:m});window.adsbygoogle.requestNonPersonalizedAds=d.marketing?0:1})</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.verificationMeta }}" crossorigin="anonymous"></script>{% endif %}
   <meta name="description" content="{{ pageDescription }}">
   <link rel="canonical" href="{{ canonical }}">
   <link rel="alternate" hreflang="en" href="{{ canonical }}">
@@ -59,8 +61,6 @@
   <script src="{{ '/js/site.js' | asset }}" defer></script>
   <script src="{{ '/js/card-row.js' | asset }}" defer></script>
   <script src="{{ '/js/consent.js' | asset }}" defer></script>
-  {# Publisher script only, while adsense.client is empty. ads.js takes over once a client is set. Preview mode must not request Google. #}
-  {% if not site.adsense.client and not site.adsense.preview %}<script type="text/plain" data-consent="marketing" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3478045513744031" crossorigin="anonymous"></script>{% endif %}
   <script src="{{ '/js/analytics.js' | asset }}" defer data-ga4-id="{{ site.analytics.GA4_ID | escape }}" data-clarity-id="{{ site.analytics.CLARITY_ID | escape }}"></script>
   <script src="{{ '/js/newsletter.js' | asset }}" defer></script>
   <script type="text/plain" data-consent="analytics" data-src="https://subscribe-forms.beehiiv.com/attribution.js"></script>

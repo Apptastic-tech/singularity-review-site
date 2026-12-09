@@ -15,7 +15,8 @@ export default {
   adsense: {
     // Empty client disables every ad slot and the loader in the default build.
     client: "",
-    verificationMeta: "",
+    // Publisher id for the AdSense detection meta tag and the always-on loader in the base layout. Ad slots stay off while client is empty.
+    verificationMeta: "ca-pub-3478045513744031",
     preview: process.env.ADSENSE_PREVIEW === "1",
     slots: {
       articleA: "[AdSense ad unit ID]",

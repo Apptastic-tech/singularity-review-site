@@ -34,13 +34,13 @@ After you sign up, beehiiv's script can set a cookie on this site so the form kn
 
 ## Advertising
 
-We use Google AdSense. The Google advertising script loads only after you click Accept on the cookie banner, or turn on Marketing and save in Cookie settings. Decline keeps it off. Google and third-party vendors use cookies and similar technologies to serve ads based on prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on those visits.
+We use Google AdSense. The Google AdSense script loads on every page, but until you click Accept on the cookie banner, or turn on Marketing and save in Cookie settings, it is told not to use advertising cookies or personalise ads, and Google may receive your IP address and basic request details when it loads. Decline keeps it that way. Google and third-party vendors use cookies and similar technologies to serve ads based on prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on those visits.
 
-Granting Marketing allows personalised ads and the corresponding advertising storage and data signals. Rejecting Marketing leaves those signals denied and does not load the advertising script. Analytics is a separate choice. You can change either choice in Cookie settings in the footer.
+Granting Marketing allows personalised ads and the corresponding advertising storage and data signals. Rejecting Marketing leaves those signals denied. Analytics is a separate choice. You can change either choice in Cookie settings in the footer.
 
 Some articles include a click-to-load YouTube player. The still image is hosted on this site. No YouTube player, iframe or cookies load until you press play, and play loads a privacy-enhanced YouTube embed (youtube-nocookie.com) only if Marketing is on. If Marketing is off, Cookie settings opens so you can change that choice, or you can watch the video on YouTube instead. Once the embed loads, Google may set cookies and collect data as described in its [cookie information](https://policies.google.com/technologies/cookies). Turning Marketing off removes a player that has already loaded.
 
-You can opt out of personalised advertising through [Google Ads Settings](https://adssettings.google.com) and the choices available at [aboutads.info](https://www.aboutads.info). Read [How Google uses information from sites that use its services](https://policies.google.com/technologies/ads) for Google's advertising practices and its [cookie information](https://policies.google.com/technologies/cookies) for examples of cookie purposes and durations.
+You can opt out of personalised advertising through [Google Ads Settings](https://adssettings.google.com) and the choices available at [aboutads.info](https://www.aboutads.info). Read [How Google uses information from sites that use its services](https://policies.google.com/technologies/ads) for Google's advertising practices, [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) for the third-party vendors involved, and its [cookie information](https://policies.google.com/technologies/cookies) for examples of cookie purposes and durations.
 
 For visitors in the EEA, UK and Switzerland, Google requires a Google-certified consent management platform integrated with the IAB TCF. Our own banner is not a certified CMP. Before serving ads in those regions, we must enable AdSense Privacy & messaging and defer our banner's overlapping choices to it, or adopt another certified CMP. The local banner alone is not sufficient for that launch.
 
@@ -51,7 +51,7 @@ For visitors in the EEA, UK and Switzerland, Google requires a Google-certified 
 | Advertising cookies and similar technologies | Ad delivery, measurement and personalisation | Set by Google only after you accept Marketing | Google and its advertising partners |
 | YouTube privacy-enhanced embed cookies and similar technologies | Video playback, measurement and advertising | Set by Google only after you press play with Marketing accepted | Google |
 
-Exact cookies depend on Google's configuration and reader choices. No AdSense cookies are set until you accept Marketing. Denied marketing does not grant advertising storage, and the advertising script does not load. YouTube embed cookies are not set until you press play with Marketing accepted.
+Exact cookies depend on Google's configuration and reader choices. No AdSense cookies are set until you accept Marketing. Denied marketing does not grant advertising storage. YouTube embed cookies are not set until you press play with Marketing accepted.
 
 ## Purposes and legal basis
 
