@@ -167,6 +167,11 @@ figcaption { color: var(--muted); font-size: 13px; padding: 12px 20px 0; }
 .share-btn:focus-visible, .share-control:focus-visible, .reaction:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
 .share-end { padding-block: 24px; }
 .share-end .plain-label { margin: 0 0 14px; }
+.author-signoff { padding-block: 24px; border-bottom: 1px solid var(--line, currentColor); }
+.author-signoff .plain-label { margin: 0 0 6px; }
+.author-signoff-name { margin: 0 0 6px; font-size: 24px; font-weight: 600; }
+.author-signoff-name a { color: inherit; text-decoration: none; }
+.author-signoff-text { margin: 0; color: var(--muted); }
 
 /* Reactions */
 .reactions { padding-block: 8px 28px; }

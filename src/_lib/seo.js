@@ -98,10 +98,12 @@ export function pageGraph(data, image) {
   }
   if (data.ogType === 'article') {
     let author = ref(orgId);
-    if (data.author && data.author !== site.defaultAuthor) {
-      const slug = slugify(data.author);
-      const profile = data.authorProfiles?.find(item => item.slug === slug || item.name === data.author) || {};
-      const entity = personEntity({ ...profile, name: data.author, slug }, site);
+    // House articles are signed by the editor, so the editor is the article author.
+    const authorName = data.author && data.author !== site.defaultAuthor ? data.author : site.editor?.name;
+    if (authorName) {
+      const slug = slugify(authorName);
+      const profile = data.authorProfiles?.find(item => item.slug === slug || item.name === authorName) || {};
+      const entity = personEntity({ ...profile, name: authorName, slug }, site);
       graph.push(entity);
       author = ref(entity['@id']);
     }

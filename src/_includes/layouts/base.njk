@@ -19,6 +19,7 @@
   {% if site.adsense.verificationMeta and not site.adsense.client and not site.adsense.preview %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});window.srGoogleConsentInitialized=true;(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;window.addEventListener('sr:consent',function(e){var d=e.detail||{},m=d.marketing?'granted':'denied';gtag('consent','update',{ad_storage:m,ad_user_data:m,ad_personalization:m});window.adsbygoogle.requestNonPersonalizedAds=d.marketing?0:1})</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.verificationMeta }}" crossorigin="anonymous"></script>{% endif %}
   <meta name="description" content="{{ pageDescription }}">
+  {% if bylineName %}<meta name="author" content="{{ bylineName }}">{% endif %}
   <link rel="canonical" href="{{ canonical }}">
   <link rel="alternate" hreflang="en" href="{{ canonical }}">
   <link rel="alternate" hreflang="x-default" href="{{ canonical }}">

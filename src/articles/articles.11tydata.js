@@ -12,5 +12,9 @@ export default {
       data.draft ? false : `/articles/${data.page.fileSlug.replace(/^\d{4}-\d{2}-\d{2}-/, "")}/`,
     author: (data) => data.author || data.site.defaultAuthor,
     authorUrl: (data) => (isPerson(data) ? `/authors/${authorSlug(data.author)}/` : ""),
+    // Name and link shown in the byline. House articles (author: Singularity Review) are signed by the editor.
+    // data.author itself is left unchanged because sections and feeds use it.
+    bylineName: (data) => (isPerson(data) ? data.author : data.site.editor.name),
+    bylineUrl: (data) => (isPerson(data) ? `/authors/${authorSlug(data.author)}/` : data.site.editor.url),
   },
 };

@@ -13,8 +13,10 @@ layout: layouts/base.njk
     {% if opinion %}<p class="plain-label">Opinion</p>{% endif %}
     <h1 class="article-title">{{ title }}</h1>
     <p class="article-dek">{{ description }}</p>
-    <p class="byline meta">{{ byline(author, authorUrl, page.date, content | readingTime) }}</p>
-    {% if site.editor %}<p class="byline byline-editor meta">Edited by <a class="byline-author" href="{{ site.editor.url }}">{{ site.editor.name }}</a>{% if updated and (updated | isoDate | truncate(10, true, "")) != (page.date | isoDate | truncate(10, true, "")) %} <span aria-hidden="true">·</span> Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>{% endif %}
+    <p class="byline meta">{{ byline(bylineName, bylineUrl, page.date, content | readingTime) }}</p>
+    {%- set isUpdated = updated and (updated | isoDate | truncate(10, true, "")) != (page.date | isoDate | truncate(10, true, "")) %}
+    {% if site.editor and bylineName == site.editor.name %}{% if isUpdated %}<p class="byline byline-editor meta">Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time></p>{% endif %}
+    {% elif site.editor %}<p class="byline byline-editor meta">Edited by <a class="byline-author" href="{{ site.editor.url }}">{{ site.editor.name }}</a>{% if updated and (updated | isoDate | truncate(10, true, "")) != (page.date | isoDate | truncate(10, true, "")) %} <span aria-hidden="true">·</span> Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>{% endif %}
     {{ shareBar(shareUrl, title, "compact") }}
   </header>
   {% if takeaways.length %}<section class="article-takeaways reading-width" aria-labelledby="takeaways-heading">
@@ -33,6 +35,11 @@ layout: layouts/base.njk
     {% endfor %}
   </section>{% endif %}
   <footer class="article-footer reading-width">
+    <aside class="author-signoff" aria-label="About the author">
+      <p class="plain-label">Signed</p>
+      <p class="author-signoff-name"><a href="{{ bylineUrl }}" rel="author">{{ bylineName }}</a></p>
+      {% if bylineName == site.editor.name %}<p class="author-signoff-text">Ararat Ovsepian is the founder and editor of Singularity Review. AI tools help with research and drafting; he reviews, edits and approves every article before it is published.</p>{% endif %}
+    </aside>
     {% include "reactions.njk" %}
     <div class="share-end">
       <p class="plain-label">Share this article</p>
