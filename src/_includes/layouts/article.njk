@@ -9,14 +9,14 @@ layout: layouts/base.njk
 {%- set shareUrl = page.url | absoluteUrl(site.url) -%}
 <article class="article">
   <header class="article-header reading-width">
-    <a class="category-label category-link" href="/category/{{ category | slugify }}/">{{ category }}</a>
     {% if opinion %}<p class="plain-label">Opinion</p>{% endif %}
     <h1 class="article-title">{{ title }}</h1>
     <p class="article-dek">{{ description }}</p>
     <p class="byline meta">{{ byline(bylineName, bylineUrl, page.date, content | readingTime) }}</p>
     {%- set isUpdated = updated and (updated | isoDate | truncate(10, true, "")) != (page.date | isoDate | truncate(10, true, "")) %}
     {% if site.editor and bylineName == site.editor.name %}{% if isUpdated %}<p class="byline byline-editor meta">Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time></p>{% endif %}
-    {% elif site.editor %}<p class="byline byline-editor meta">Edited by <a class="byline-author" href="{{ site.editor.url }}">{{ site.editor.name }}</a>{% if updated and (updated | isoDate | truncate(10, true, "")) != (page.date | isoDate | truncate(10, true, "")) %} <span aria-hidden="true">·</span> Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>{% endif %}
+    {% elif site.editor %}<p class="byline byline-editor meta">Edited by <a class="byline-author" href="{{ site.editor.url }}">{{ site.editor.name }}</a>{% if updated and (updated | isoDate | truncate(10, true, "")) != (page.date | isoDate | truncate(10, true, "")) %}, updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>{% endif %}
+    <p class="meta article-topic">Filed under <a class="category-link" href="/category/{{ category | slugify }}/">{{ category }}</a></p>
     {{ shareBar(shareUrl, title, "compact") }}
   </header>
   {% if takeaways.length %}<section class="article-takeaways reading-width" aria-labelledby="takeaways-heading">

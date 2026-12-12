@@ -18,9 +18,9 @@
     {% endeach %}
   </div>
   {% if carouselItems.length > 1 %}<div class="carousel-controls" hidden data-carousel-controls>
-    <button type="button" aria-label="Previous featured article" data-carousel-prev>←</button>
+    <button type="button" aria-label="Previous featured article" data-carousel-prev><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <button class="carousel-play" type="button" data-carousel-play>Pause auto-advance</button>
-    <button type="button" aria-label="Next featured article" data-carousel-next>→</button>
+    <button type="button" aria-label="Next featured article" data-carousel-next><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>{% endif %}
   <p class="sr-only" role="status" aria-live="polite" data-carousel-status></p>
 </section>
