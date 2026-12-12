@@ -29,7 +29,7 @@ export default {
   editor: { name: "Ararat Ovsepian", slug: "ararat-ovsepian", url: "/authors/ararat-ovsepian/" },
   // Intro text per category slug. Categories without an intro are noindexed and left out of the sitemap.
   categoryIntros: {},
-  defaultImage: "/images/brand/og-default-v2.jpg",
+  defaultImage: "/images/brand/og-default-v3.jpg",
   defaultImageAlt: "Singularity Review beside an amber ring around a dark disc above an observatory and mountain skyline at night",
   facebook: "https://www.facebook.com/profile.php?id=61595278645448",
   instagram: "https://www.instagram.com/singularityreview/",
