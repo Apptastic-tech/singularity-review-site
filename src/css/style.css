@@ -104,6 +104,7 @@ figcaption { color: var(--muted); font-size: 13px; padding: 12px 20px 0; }
 .prose blockquote { margin: 1.6em 0; padding-left: 24px; font-size: 24px; font-style: italic; }
 .prose hr { display: none; }
 .prose img { margin-block: 24px; }
+.prose img.inline-art { display: block; width: 66%; min-width: min(100%, 300px); height: auto; margin: 28px auto; }
 .prose pre { max-width: 100%; overflow-x: auto; padding: 20px; background: var(--ink-2); font-size: 16px; }
 .prose code { font-size: .85em; }
 .prose table { display: block; max-width: 100%; overflow-x: auto; }
