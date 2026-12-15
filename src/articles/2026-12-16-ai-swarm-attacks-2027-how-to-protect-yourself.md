@@ -16,7 +16,7 @@ takeaways:
   - "Leading security research labs such as Symantec, SentinelOne, ZeroFox and Kaspersky say swarms of AI agents will run far more hacks in 2027."
   - "The largest documented case so far is CrowdStrike's VAPOR PANDA and ARTEX campaign, which CrowdStrike says targeted about 290 organizations in nearly 60 countries by December 10."
   - "Prompt injection is not solved, so AI agents need least privilege, separate roles and human approval for irreversible actions."
-  - "The author's proposal is a defensive swarm of cheap watcher agents with a smarter responder and a two-person rule, a design for which he has seen no published results."
+  - "Our proposed defense is a swarm of cheap watcher agents backed by a smarter responder and a two-person rule. It is a design proposal, not a proven strategy, and we have seen no published results testing it."
 sources:
   - title: "Attackers pick the target, AI does the rest: cyber predictions for 2027"
     publisher: "Symantec"
