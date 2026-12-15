@@ -90,7 +90,7 @@ A [society of AIs](/articles/emergence-of-ai-collective-mind/) that can do this 
 
 ## Where the freeze argument lands
 
-The fourth answer is to refuse the next step. A debate posted this week, between the computer scientist Roman Yampolskiy and the sports scientist Mike Israetel, spent more than two hours on whether many superintelligences can police one another, or whether the safer move is not to build them at all.
+The fourth answer is to refuse the next step. A debate posted this week, between the computer scientist [Roman Yampolskiy](/articles/the-coin-flip/) and the sports scientist Mike Israetel, spent more than two hours on whether many superintelligences can police one another, or whether the safer move is not to build them at all.
 
 On 12 November, Irreplaceable Education Fund, Public Citizen, Heat Initiative, and Future Tech Insights, which does business as the Alliance for Secure AI, sued Anthropic, Google, Meta, OpenAI, and SpaceX Super Intelligence in San Francisco Superior Court under California's Unfair Competition Law.
 

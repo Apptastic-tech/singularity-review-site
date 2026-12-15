@@ -105,7 +105,7 @@ The most useful way to read this research is to keep two questions apart. The fi
 
 On the first question, we think the honest position today is uncertainty, leaning cautious. The strongest early result was modest and unreliable by its authors' own account, and a year of replication has shown how many ordinary explanations compete with introspection. That does not mean the answer is no. It means claims should be stated with care, and "the model said so" should never count as evidence on its own.
 
-We also think the measurement problem deserves more attention than the headline question. Decisions about AI safety and AI welfare increasingly rest on claims about what models prefer or avoid, and if the instruments are not validated those claims float. Funding work like the calibration study, where the answer is known in advance, seems to us a better investment than another round of confident interpretation.
+We also think the measurement problem deserves more attention than the headline question. Decisions about AI safety and [AI welfare](/articles/qualiaphobic-ai-should-we-build-machines-that-cannot-be-conscious/) increasingly rest on claims about what models prefer or avoid, and if the instruments are not validated those claims float. Funding work like the calibration study, where the answer is known in advance, seems to us a better investment than another round of confident interpretation.
 
 Finally, because we do not know whether AI systems have experiences, we think it is sensible to keep studying the question, and to treat AI systems kindly in the meantime. That is a low-cost position that does not depend on settling the debate. It is our opinion, not a finding of any study above.
 

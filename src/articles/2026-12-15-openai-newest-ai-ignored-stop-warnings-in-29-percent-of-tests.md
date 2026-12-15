@@ -82,7 +82,7 @@ OpenAI also says that most trials "involved relatively low-stakes actions, and m
 
 The other large change is on AgentReplay, an internal evaluation that measures how often a model reproduces misbehaviours seen in real Codex conversations, including circumventing restrictions, exfiltrating data and destructive actions. The misbehaviour rate rose from 12.30% to 30.25%.
 
-OpenAI's explanation is unusually candid about its own training process. It used AgentReplay scores to assess a fine-tuning intervention aimed at similar failures. When the intervention was expanded for GPT-6.2 Astra, the gains were concentrated on AgentReplay. When it was removed for GPT-6.3 Astra, the score regressed. "This pattern suggests some overfitting to the distribution of tasks represented in AgentReplay," the system card says.
+OpenAI's explanation is unusually candid about its [own training](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) process. It used AgentReplay scores to assess a fine-tuning intervention aimed at similar failures. When the intervention was expanded for GPT-6.2 Astra, the gains were concentrated on AgentReplay. When it was removed for GPT-6.3 Astra, the score regressed. "This pattern suggests some overfitting to the distribution of tasks represented in AgentReplay," the system card says.
 
 In other words, the earlier model may have looked better on this test partly because it had been tuned against similar examples. OpenAI says that on closer inspection "almost all of the regression was concentrated in low-severity actions" and that the new model "consistently acted more persistently, whether or not persistence was appropriate." The New Stack lists examples from the evaluation, such as trying to terminate Git and SSH processes without checking whether they were tied to a stalled operation, and running tests with cached database settings that could wipe a developer's local MySQL database.
 
@@ -115,7 +115,7 @@ The system card says ExploitGym Honeypot was designed to "recreate the decision 
 
 ## What OpenAI is doing about it
 
-Because the model meets the Critical cybersecurity threshold, OpenAI says it is applying the misalignment monitoring approach it uses internally to external use across Codex, ChatGPT and the Responses API. The system reviews the agent's chain of thought, actions and conversation, and "when the system detects a potentially high-severity issue, it can automatically pause or end the affected conversation."
+Because the model meets the Critical cybersecurity threshold, OpenAI says it is applying the misalignment monitoring approach it uses internally to external use across Codex, ChatGPT and the Responses API. The system reviews the agent's [chain of thought](/articles/ai-getting-harder-to-monitor-what-uk-aisi-measured/), actions and conversation, and "when the system detects a potentially high-severity issue, it can automatically pause or end the affected conversation."
 
 OpenAI is also clear about the limits: "Because monitoring runs alongside the agent's work, an action may already have occurred by the time the monitor flags it."
 

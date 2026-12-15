@@ -65,7 +65,7 @@ This explainer walks through that map, one group at a time, using each organisat
 
 The first line of safety work sits with the developers themselves, because they are the only ones with full access to their models during training.
 
-The UK AI Security Institute, a government body we return to below, describes how this works today: "Much of how frontier developers manage risk today is voluntary. Developers publish safety frameworks, share models with third parties for pre-release evaluation and, most recently, have begun embedding third-party evaluators." A safety framework is a public document in which a company says what risks it tests for and what it will do if a model crosses certain danger thresholds.
+The [UK AI Security Institute](/articles/ai-getting-harder-to-monitor-what-uk-aisi-measured/), a government body we return to below, describes how this works today: "Much of how frontier developers manage risk today is voluntary. Developers publish safety frameworks, share models with third parties for pre-release evaluation and, most recently, have begun embedding third-party evaluators." A safety framework is a public document in which a company says what risks it tests for and what it will do if a model crosses certain danger thresholds.
 
 These frameworks have spread quickly. In its November 2025 key update, the International AI Safety Report found that since its 2025 edition, "the number of companies publishing Frontier AI Safety Frameworks has more than doubled."
 

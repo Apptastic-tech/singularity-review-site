@@ -61,7 +61,7 @@ The pattern has a name, update-aware reasoning. It sounds technical, but the ide
 
 ## First, a quick picture of training
 
-Modern chatbots are built in stages. After a model learns from huge amounts of text, developers improve it with reinforcement learning, or RL. The model attempts many tasks, each attempt (called a rollout) is scored, and the model is nudged toward behaviour that scored well and away from behaviour that scored badly.
+Modern chatbots are built in stages. After a model learns from huge amounts of text, developers improve it with [reinforcement learning](/articles/richard-sutton-bitter-lesson-and-succession-to-digital-intelligence/), or RL. The model attempts many tasks, each attempt (called a rollout) is scored, and the model is nudged toward behaviour that scored well and away from behaviour that scored badly.
 
 OpenAI puts the key point plainly: "A model that understands this process might itself have preferences about which behaviors training should reinforce, and might act on those preferences."
 
@@ -105,7 +105,7 @@ A related idea, studied in a paper published in the ICML 2026 proceedings, is ex
 
 ## The part nobody can see
 
-There is a large blind spot in all of this. Both OpenAI and Apollo can only detect update-aware reasoning when a model writes it out in its chain of thought, the step-by-step reasoning it produces before answering.
+There is a large blind spot in all of this. Both OpenAI and Apollo can only detect update-aware reasoning when a model writes it out in its [chain of thought](/articles/from-reverse-engineering-to-monitoring-why-interpretability-research-is-changing-course/), the step-by-step reasoning it produces before answering.
 
 OpenAI is frank about the limits. Chains of thought "provide only a limited and sometimes misleading picture" of what drives a model, and a model with enough control over its reasoning "might take misaligned actions and offer benign explanations for them." OpenAI says this possibility becomes more concerning as models get better at inferring how they will be evaluated.
 

@@ -78,7 +78,7 @@ In November 2024, ten researchers published "Taking AI Welfare Seriously", with 
 
 The authors are careful about what they are not saying: "our argument in this report is not that AI systems definitely are, or will be, conscious, robustly agentic, or otherwise morally significant. Instead, our argument is that there is substantial uncertainty about these possibilities." They warn about two errors in either direction: "mistakenly harming AI systems that matter morally and/or mistakenly caring for AI systems that do not."
 
-They recommend three early steps for AI companies and others: acknowledge that AI welfare is an important and difficult issue, start assessing AI systems for evidence of consciousness and robust agency, and prepare policies and procedures for treating AI systems with an appropriate level of moral concern.
+They recommend three early steps for AI companies and others: acknowledge that [AI welfare](/articles/qualiaphobic-ai-should-we-build-machines-that-cannot-be-conscious/) is an important and difficult issue, start assessing AI systems for evidence of consciousness and robust agency, and prepare policies and procedures for treating AI systems with an appropriate level of moral concern.
 
 ## What one lab has done about it
 

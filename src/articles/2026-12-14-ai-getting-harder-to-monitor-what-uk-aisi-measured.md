@@ -35,7 +35,7 @@ faq:
     a: "AISI says its recent tests include GPT-6 Astra, Gemini 4 Argon, Mythos 5.2 and GPT-6.2 Astra, with full chain-of-thought reasoning and safeguards-off access, plus baseline models for comparison."
 ---
 
-When an AI agent carries out a long task, it often writes down its reasoning as it goes. This running commentary, called the chain of thought, has become one of the most valuable tools for checking what an AI is doing and why. If an agent plans something it should not do, that plan may show up in the reasoning, where a monitor can catch it.
+When an AI agent carries out a long task, it often writes down its reasoning as it goes. This running commentary, called the [chain of thought](/articles/from-reverse-engineering-to-monitoring-why-interpretability-research-is-changing-course/), has become one of the most valuable tools for checking what an AI is doing and why. If an agent plans something it should not do, that plan may show up in the reasoning, where a monitor can catch it.
 
 On 2 December 2026, the UK AI Security Institute (AISI) published a technical report called "Evidence & Trends in AI Monitorability". Its message is that several of the properties that make this kind of oversight possible are weakening, "some faster than we anticipated."
 
@@ -77,7 +77,7 @@ Much of the value of chain of thought comes from humans being able to read it, t
 
 AISI says it has noticed "a trend of AI reasoning growing somewhat more difficult for humans to understand." GPT-6 Astra's raw reasoning traces "are markedly harder to understand than those of previous models." In later turns of agentic tasks, it "routinely drops the spaces between words", despite no obvious token-efficiency benefit, and uses an abbreviated, non-standard vocabulary and grammar. The content is usually recoverable, but only with substantial effort.
 
-The report suggests this may be a natural result of training models with reinforcement learning for longer without pressure on their reasoning, and says it is not in itself evidence that any one developer has made worse trade-offs than another.
+The report suggests this may be a natural result of training models with [reinforcement learning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) for longer without pressure on their reasoning, and says it is not in itself evidence that any one developer has made worse trade-offs than another.
 
 ## Finding 4: evading monitors that see only actions
 

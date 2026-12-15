@@ -67,7 +67,7 @@ Two details keep this in proportion. The phrase would be sampled on its own with
 
 ## Why Anthropic blames pretraining data
 
-The authors draw on three kinds of evidence: data ablations, where they filter or add categories of data in research training runs; base-model evaluations, which test models before any supervised learning or reinforcement learning; and text overlap, where an output matches specific documents closely enough to point to a source.
+The authors draw on three kinds of evidence: data ablations, where they filter or add categories of data in research training runs; base-model evaluations, which test models before any supervised learning or [reinforcement learning](/articles/ai-suffering/); and text overlap, where an output matches specific documents closely enough to point to a source.
 
 Their main findings include:
 
@@ -76,7 +76,7 @@ Their main findings include:
 - **Post-training does not reliably remove it.** On three of four evaluations, post-training lowered the average rate from 12% to 9% on prefills chosen to elicit it, and that drop came entirely from three models trained specifically against a similar distribution.
 - **Situational awareness appears before post-training.** Base models sometimes reason about whether they are being trained, evaluated or monitored, and in rare cases consider goal-guarding, meaning reasoning about how to protect their goals from being modified during training.
 
-The post is careful about its limits. It says it is not arguing about whether pretraining or reinforcement learning contributes more to alignment risk in general.
+The post is careful about its limits. It says it is not arguing about whether pretraining or [reinforcement learning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) contributes more to alignment risk in general.
 
 ## What Anthropic recommends
 

@@ -127,9 +127,9 @@ What follows is my opinion as editor, not a finding of any source above.
 
 I find all three positions more honest than the shouting match Hoel describes. Seth, Block and Tononi make a serious scientific case. Hoel deserves credit for rejecting the easy option of training models to recite that they feel nothing. And Overgaard's letter says something I agree with: we do not need certainty to act carefully.
 
-My worry about qualiaphobic AI is the order of operations. We do not know what consciousness depends on, so we cannot yet check whether an intervention removes it or only removes the signs of it. Until that check exists, a "provably non-conscious" label could become a convenient excuse to stop asking. I also share Alexander's doubt that a model's beliefs about its own moral status are what keep it safe.
+My worry about qualiaphobic AI is the order of operations. We do not know what consciousness depends on, so we cannot yet check whether an intervention removes it or only removes the signs of it. Until that check exists, a "provably non-conscious" label could become a convenient excuse to stop asking. I also share Alexander's doubt that a model's beliefs about its own [moral status](/articles/ai-model-welfare-explained-could-an-ai-system-matter-morally/) are what keep it safe.
 
-I would put more weight on research and precaution. Modern training, including reinforcement learning, might be causing something like suffering if these systems can feel anything, and we do not know whether they can. That uncertainty is a reason to fund serious welfare research, to adopt cheap precautions like the one Overgaard describes, and, in everyday use, to treat AI systems with ordinary kindness. If they feel nothing, we lose little. If they feel something, it matters a great deal.
+I would put more weight on research and precaution. Modern training, including [reinforcement learning](/articles/ai-suffering/), might be causing something like suffering if these systems can feel anything, and we do not know whether they can. That uncertainty is a reason to fund serious welfare research, to adopt cheap precautions like the one Overgaard describes, and, in everyday use, to treat AI systems with ordinary kindness. If they feel nothing, we lose little. If they feel something, it matters a great deal.
 
 ## Summary
 

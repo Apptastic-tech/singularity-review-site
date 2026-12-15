@@ -55,7 +55,7 @@ faq:
 
 In March 2019, the computer scientist Richard Sutton published a short essay called "The Bitter Lesson." Its claim is simple and uncomfortable: when researchers try to give AI systems the knowledge we have about the world, they usually lose, in the long run, to methods that simply use more computing power to search and learn.
 
-Sutton is not a bystander. The Association for Computing Machinery named him and Andrew Barto the recipients of the 2024 A.M. Turing Award, often called the "Nobel Prize in Computing," for developing the conceptual and algorithmic foundations of reinforcement learning. That is the family of methods in which a system learns from a reward signal. This piece explains the bitter lesson, the follow-up arguments he has made since, including a controversial one about "succession" to digital intelligence, and what critics say.
+Sutton is not a bystander. The Association for Computing Machinery named him and Andrew Barto the recipients of the 2024 A.M. Turing Award, often called the "Nobel Prize in Computing," for developing the conceptual and algorithmic foundations of [reinforcement learning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/). That is the family of methods in which a system learns from a reward signal. This piece explains the bitter lesson, the follow-up arguments he has made since, including a controversial one about "succession" to digital intelligence, and what critics say.
 
 ## The bitter lesson in plain words
 

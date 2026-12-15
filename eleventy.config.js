@@ -320,6 +320,21 @@ export default function (eleventyConfig) {
     return Math.max(1, Math.round(words / 230));
   });
 
+  // Rank other articles by shared tags, same category and shared title words (newest first on ties).
+  eleventyConfig.addFilter("relatedTo", (arr, url, tags, category, n) => {
+    const mine = new Set((tags || []).map((t) => String(t).toLowerCase()));
+    const words = (s) => new Set(String(s || "").toLowerCase().match(/[a-z]{5,}/g) || []);
+    const self = (arr || []).find((i) => i.url === url);
+    const myWords = words(self && self.data && self.data.title);
+    const scored = (arr || []).filter((i) => i.url !== url).map((i, idx) => {
+      const t = (i.data.tags || []).map((x) => String(x).toLowerCase());
+      const shared = t.filter((x) => mine.has(x)).length;
+      const tw = [...words(i.data.title)].filter((w) => myWords.has(w)).length;
+      return { i, idx, score: shared * 3 + (i.data.category === category ? 2 : 0) + tw * 0.5 };
+    });
+    scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
+    return scored.slice(0, n).map((x) => x.i);
+  });
   eleventyConfig.addFilter("limit", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("exclude", (arr, url) =>
     (arr || []).filter((item) => item.url !== url)

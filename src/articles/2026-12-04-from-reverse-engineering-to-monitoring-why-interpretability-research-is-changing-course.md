@@ -67,7 +67,7 @@ Its stated priorities are white-box monitoring, root-causing problem behaviors, 
 
 ## Why monitoring matters now
 
-The sharpest reason in the note is about what we can see. Today a common safety method is black-box monitoring: read what a model outputs and the reasoning it writes out, known as its chain of thought. Anthropic says that as models grow more capable, "we may become less able to catch problems using these methods, because more of the model's thinking takes place internally without being verbalized."
+The sharpest reason in the note is about what we can see. Today a common safety method is black-box monitoring: read what a model outputs and the reasoning it writes out, known as its [chain of thought](/articles/ai-getting-harder-to-monitor-what-uk-aisi-measured/). Anthropic says that as models grow more capable, "we may become less able to catch problems using these methods, because more of the model's thinking takes place internally without being verbalized."
 
 It gives an example from its own testing: "we found that Claude Mythos 5.2 is much more capable than previous Claude models at solving problems without verbalizing its reasoning in its chain of thought". It adds that OpenAI has reported that the chain of thought of GPT-6 Astra is less monitorable than that of GPT-5.6 Sol. We have only Anthropic's account of that OpenAI report. The conclusion Anthropic draws is that this "increases the urgency" of white-box techniques, which inspect internal activations directly.
 

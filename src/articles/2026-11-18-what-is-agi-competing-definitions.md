@@ -58,7 +58,7 @@ faq:
 
 AGI, short for artificial general intelligence, is the most used and least agreed term in AI. Labs name it as their goal, investors price it, and critics say it is a moving target. Yet when you put the main definitions side by side, they are not measuring the same thing. One counts economic work. One rates performance across tasks. One gives a psychometric score. One asks how quickly a system learns something new. This explainer sets them out, shows where they disagree, and ends with a short checklist for reading any claim that AGI is near, here, or far away.
 
-On 16 November we looked at Shane Legg's argument that human intelligence is not the ceiling, and his own forecast. This piece is the reference guide behind that debate: what people actually mean when they use the word.
+On 16 November we looked at [Shane Legg's](/articles/shane-legg-human-intelligence-not-the-ceiling/) argument that human intelligence is not the ceiling, and his own forecast. This piece is the reference guide behind that debate: what people actually mean when they use the word.
 
 ## Where the term came from
 
