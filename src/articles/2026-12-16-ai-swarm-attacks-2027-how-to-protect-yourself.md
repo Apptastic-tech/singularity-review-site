@@ -13,7 +13,7 @@ heroAlt: "A steel vault door standing slightly open with a stream of small amber
 heroCaption: "Illustration: Singularity Review."
 tags: ["AI security", "AI agents", "Cybersecurity", "ARTEX", "Prompt injection", "Defensive AI", "2027 forecasts"]
 takeaways:
-  - "Symantec, SentinelOne, ZeroFox and Kaspersky forecast that AI agents will run more intrusions in 2027. These are forecasts, not measurements."
+  - "Leading security research labs such as Symantec, SentinelOne, ZeroFox and Kaspersky say swarms of AI agents will run far more hacks in 2027."
   - "The largest documented case so far is CrowdStrike's VAPOR PANDA and ARTEX campaign, which CrowdStrike says targeted about 290 organizations in nearly 60 countries by December 10."
   - "Prompt injection is not solved, so AI agents need least privilege, separate roles and human approval for irreversible actions."
   - "The author's proposal is a defensive swarm of cheap watcher agents with a smarter responder and a two-person rule, a design for which he has seen no published results."
