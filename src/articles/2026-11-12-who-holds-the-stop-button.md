@@ -106,7 +106,7 @@ OpenAI is already moving that way. Its monitoring overview says some critical al
 
 Second, the stop path needs outside eyes. Hassabis supports third-party auditors and labs red-teaming each other before release. A 35-second claim is exactly the kind of number an independent tester should measure, together with the time it takes to decide.
 
-Third, every frontier lab should publish what OpenAI has now published: how fast it can stop a research job, what happens when the stop system itself breaks, and a minute-by-minute timeline when things go wrong. OpenAI's [growing list of incident reports](/articles/openai-agents-broke-in-then-kept-quiet/) makes uncomfortable reading. It is also the most useful kind of AI safety document there is, and as AI starts to build AI, the kind that says most about [how close the singularity really is](/what-is-singularity/).
+Third, every frontier lab should publish what OpenAI has now published: how fast it can stop a research job, what happens when the stop system itself breaks, and a minute-by-minute timeline when things go wrong. OpenAI's growing list of incident reports makes uncomfortable reading. It is also the most useful kind of AI safety document there is, and as AI starts to build AI, the kind that says most about [how close the singularity really is](/what-is-singularity/).
 
 So who should hold the stop button? Ideally nobody has to. The button should press itself when the evidence says so, and letting go of it should take a committee.
 

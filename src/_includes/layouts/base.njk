@@ -23,7 +23,7 @@
   <link rel="canonical" href="{{ canonical }}">
   <link rel="alternate" hreflang="en" href="{{ canonical }}">
   <link rel="alternate" hreflang="x-default" href="{{ canonical }}">
-  {% if noindex or (cat and not site.categoryIntros[cat.slug]) %}<meta name="robots" content="noindex, follow">{% endif %}
+  {% if noindex or (cat and not site.categoryIntros[cat.slug]) or (homeFeed and pagination and pagination.pageNumber > 0) %}<meta name="robots" content="noindex, follow">{% endif %}
   <meta name="theme-color" content="#0B0C0E">
   <meta name="color-scheme" content="dark">
   <meta property="og:site_name" content="{{ site.title }}">
@@ -99,7 +99,7 @@
         {{ newsletterForm("footer") }}
       </section>
       <div class="footer-bottom">
-        <nav class="footer-legal" aria-label="Policies and contact"><a href="/privacy/">Privacy</a><a href="/cookies/">Cookies</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a><button class="privacy-link" type="button" data-consent-open hidden>Cookie settings</button></nav>
+        <nav class="footer-legal" aria-label="Policies and contact"><a href="/privacy/">Privacy</a><a href="/cookies/">Cookies</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a><a href="/editorial-standards/">Editorial standards</a><button class="privacy-link" type="button" data-consent-open hidden>Cookie settings</button></nav>
         <p class="footer-copy">&copy; {{ site.year }} Singularity Review</p>
       </div>
     </div>

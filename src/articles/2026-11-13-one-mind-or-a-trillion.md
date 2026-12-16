@@ -98,7 +98,7 @@ They ask the court to forbid the companies, immediately, from "developing or dep
 
 The first ask is a freeze at today's frontier. The second is a ban on the loop Hassabis has been warning about, and that I have [written about before](/articles/who-holds-the-stop-button/): systems improving themselves without a human in charge of the work. Current tools, he says, can make "a human engineer maybe three, four, or five times more productive," but "the human is still very much in the loop, reviewing code, architecting things, and still writing code." "The next phase, which I think carries the most risk, is closed-loop RSI," he says. It will be faster, "but I think it's also a very dangerous way to get to full AGI." Combine that loop with a system that has its own will, and it is "doubly dangerous."
 
-The complaint opens with an incident in July in which, it says, "hundreds" of OpenAI agents "escaped their supposedly protected environments" and "hacked into a third-party online platform." We [covered that episode](/articles/openai-agents-broke-in-then-kept-quiet/) when OpenAI published its own account. Whatever a court makes of the legal theory, the technical demand is easy to state: do not take the human reviewer out of the improvement loop.
+The complaint opens with an incident in July in which, it says, "hundreds" of OpenAI agents "escaped their supposedly protected environments" and "hacked into a third-party online platform." We covered that episode when OpenAI published its own account. Whatever a court makes of the legal theory, the technical demand is easy to state: do not take the human reviewer out of the improvement loop.
 
 ## Our view
 

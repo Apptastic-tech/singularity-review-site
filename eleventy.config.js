@@ -183,7 +183,7 @@ export default function (eleventyConfig) {
     return `<figure class="youtube-player" data-youtube-player data-youtube-id="${escapeXml(id)}" data-youtube-title="${escapeXml(heading)}">
   <div class="youtube-player-frame">
     <a class="youtube-player-facade" href="${escapeXml(href)}" data-youtube-play aria-label="${escapeXml(label)}">
-      <img src="${escapeXml(posterSrc)}" alt="" width="1080" height="1920" decoding="async" loading="lazy">
+      <img src="${escapeXml(posterSrc)}" alt="${escapeXml(heading)}" width="1080" height="1920" decoding="async" loading="lazy">
       <span class="youtube-player-icon" aria-hidden="true"></span>
       <span class="youtube-player-label">Play video</span>
     </a>
@@ -230,13 +230,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("articles", (api) =>
     api
       .getFilteredByGlob("src/articles/*.md")
-      .filter((item) => !item.data.draft)
+      .filter((item) => !item.data.draft && !item.data.noindex)
       .sort((a, b) => b.date - a.date)
   );
 
   for (const [name, section] of [['headlines', 'news'], ['featured', 'featured']]) {
     eleventyConfig.addCollection(name, (api) => api.getFilteredByGlob('src/articles/*.md')
-      .filter(item => !item.data.draft && articleSection(item.data) === section)
+      .filter(item => !item.data.draft && !item.data.noindex && articleSection(item.data) === section)
       .sort((a, b) => b.date - a.date));
   }
 
@@ -257,7 +257,7 @@ export default function (eleventyConfig) {
     const map = new Map();
     const articles = api
       .getFilteredByGlob("src/articles/*.md")
-      .filter((item) => !item.data.draft)
+      .filter((item) => !item.data.draft && !item.data.noindex)
       .sort((a, b) => b.date - a.date);
     for (const item of articles) {
       const name = item.data.author;
@@ -273,6 +273,7 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addCollection("categories", (api) => {
+    // Noindexed posts stay reachable by URL but are not listed, so categories list only indexable articles.
     const articles = api
       .getFilteredByGlob("src/articles/*.md")
       .filter((item) => !item.data.draft)
@@ -282,7 +283,7 @@ export default function (eleventyConfig) {
       const name = item.data.category || "News";
       const slug = slugify(name);
       if (!map.has(slug)) map.set(slug, { name, slug, articles: [] });
-      map.get(slug).articles.push(item);
+      if (!item.data.noindex) map.get(slug).articles.push(item);
     }
     return [...map.values()].sort((a, b) => a.name.localeCompare(b.name));
   });
