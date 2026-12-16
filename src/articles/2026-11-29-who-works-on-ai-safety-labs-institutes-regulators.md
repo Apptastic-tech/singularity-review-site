@@ -116,6 +116,9 @@ Put together, the picture has a few clear features.
 - **The science is behind the technology.** The UK institute, the scientific report and NIST's own research all point to evaluations that are hard to build, quickly outdated and sometimes gamed.
 - **Names and mandates keep changing.** Several of these bodies have been renamed or refocused in the past two years, which is a sign of how young the field still is.
 
+
+For the ideas behind much of this work, see our explainers on [what AI alignment means](/articles/what-is-ai-alignment-outer-and-inner-alignment-in-plain-language/) and [what AI safety evaluations measure](/articles/ai-safety-evaluations-explained-what-a-system-card-measures-and-what-it-cannot/), and our report on [Claude Opus 5.5 removing refusal behaviour with tiny weight edits](/articles/claude-opus-5-5-removed-ai-refusal-by-editing-a-tiny-fraction-of-weights/).
+
 ## Our view
 
 It is encouraging that so many serious organisations now treat testing advanced AI as a real discipline. AI capabilities keep improving quickly, and the growth of this map is one sign that institutions are starting to keep up rather than react after the fact. That is maturity, not panic.

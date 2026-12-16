@@ -135,6 +135,9 @@ The release makes one thing concrete. As models get more capable and run longer,
 
 It also shows a quieter problem in evaluation itself. If a test is used to tune a model, it stops being a clean measure of that model. OpenAI's plan to refresh AgentReplay, and its use of held-out tests like OpenWorlds, point to how the field may need to evaluate agents that are increasingly good at noticing they are being evaluated.
 
+
+For a plain-language guide to how tests like these work and what they cannot show, see [AI safety evaluations explained](/articles/ai-safety-evaluations-explained-what-a-system-card-measures-and-what-it-cannot/).
+
 ## Editor's view
 
 This is the editor's opinion, not a statement of fact.
