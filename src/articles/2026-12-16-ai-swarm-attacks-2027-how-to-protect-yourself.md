@@ -9,7 +9,7 @@ summary: "Symantec, SentinelOne, ZeroFox and Kaspersky expect AI agents to run m
 description: "Security firms including Symantec, SentinelOne and ZeroFox expect AI agents to run more and more intrusions in 2027. Here are the most likely scenarios, and how to protect yourself and your own AI agents."
 seoDescription: "Symantec, SentinelOne and ZeroFox expect AI agents to run more intrusions in 2027. The likely scenarios, and how to protect yourself and your own AI agents."
 hero: /images/articles/ai-swarm-attacks-2027-how-to-protect-yourself.jpg
-heroAlt: "A steel vault door standing slightly open with a stream of small amber mechanical drones pouring through the gap, a ring of teal sentinel drones around the lock wheel and two hands turning keys in separate locks"
+heroAlt: "Aerial view at dusk of a sprawling business park of offices and small factories with lit windows, under heavy dark storm clouds, with a lone security guard carrying a flashlight walking along a fence in the foreground"
 heroCaption: "Illustration: Singularity Review."
 tags: ["AI security", "AI agents", "Cybersecurity", "ARTEX", "Prompt injection", "Defensive AI", "2027 forecasts"]
 takeaways:
@@ -142,7 +142,7 @@ Researchers expect the trend to continue in 2027. [Symantec](https://www.securit
 
 ## Two cases that show where this is going
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-2.jpg" alt="A vast wall of identical steel lockboxes, each with a small amber mechanical insect at its lock, and one lone figure at a table in the distance">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-2.jpg" alt="One person in a grey hoodie seen from behind, sitting alone at a long wooden desk in a dim apartment at night, with a row of closed laptops and phones lined up in front of them and a world map on the wall">
 
 The largest documented case so far involves ARTEX, an open-source agentic penetration testing framework. In October 2026, [CrowdStrike reported](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) that a China-nexus actor it tracks as VAPOR PANDA used it against more than 200 organizations worldwide starting October 17, with one controller reaching targets in at least 14 countries over an 11-day window. By [December 10](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/) CrowdStrike counted about 290 targeted organizations in nearly 60 countries and called it one of the largest agentic offensive framework attacks to date. A likely single operator sent about 200 short prompts, and agents made at least 357,953 model calls across 9,068 sessions, reaching code execution on some victims within roughly 6 to 16 hours on the fastest tasks. Victim counts vary: CrowdStrike's October post confirmed post-exploitation activity at nine organizations, while it told [CyberScoop](https://cyberscoop.com/china-vapor-panda-agentic-ai-artex-campaign-crowdstrike/) that about 70 percent of targets were confirmed compromised or showed moderate-confidence evidence of a successful intrusion. [Microsoft separately reported](https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/) that a second China-state aligned actor used ARTEX against hundreds of organizations, including in the ConnectWise supply chain compromise. [Anthropic's GTG-1002 report](https://www.anthropic.com/news/disrupting-AI-espionage) from 2025 was an early precedent.
 
@@ -154,7 +154,7 @@ Palo Alto's [Unit 42](https://unit42.paloaltonetworks.com/autonomous-ai-agent-th
 
 ### Hackers strike within hours of a security flaw going public
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-3.jpg" alt="A cracked steel gate with amber mechanical insects pouring through the crack beside an hourglass nearly out of sand">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-3.jpg" alt="An IT administrator leaning over a laptop on an office desk in early morning sunlight striped by window blinds, with a wall clock behind him">
 
 What it looks like: a critical flaw is announced or leaked, and within hours scanners and agents are already working through exposed servers, with no time for a normal change-approval cycle. Symantec notes that for two PHP flaws, technical details leaked a day before the fixes shipped, and says AI can increasingly read a patch, compare it with the old code and produce a working exploit in minutes. ZeroFox forecasts hours between disclosure and mass exploitation, and Mandiant's [M-Trends 2026](https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026) already put mean time to exploit at an estimated minus seven days, meaning exploitation often starts before a patch exists. SentinelOne adds that AI-written tooling can morph per attack, leaving no telltale signature.
 
@@ -162,7 +162,7 @@ Protection: shorten patch windows and turn on auto-update, but assume patching a
 
 ### More attackers using agents to strike in volume
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-4.jpg" alt="A corridor of identical steel doors with many amber mechanical insects at the handles and one door ajar with a key left in the lock">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-4.jpg" alt="A quiet street of dark, closed office and shop entrances at dusk, with one glass door left open and warm light spilling onto the sidewalk">
 
 Picture a scammer who can barely write code. In 2027 they may not need to. They hand an AI agent a list of a few thousand companies and let it try every door overnight, looking for a forgotten login page, a reused password or a server nobody updated. Each attempt is ordinary. There are just far more of them. Symantec expects the human's job to shrink to picking targets and collecting the money, and says low-skilled criminals will gain the most. The numbers already point that way: Symantec counts 7,777 claimed ransomware attacks in the first nine months of 2026, 28 percent more than a year earlier. Kaspersky is more cautious and expects AI to make attacks faster rather than change how they work.
 
@@ -170,7 +170,7 @@ Protection: when attackers try every door, the one you forgot to lock is the one
 
 ### Agents that steal credentials and move through cloud and developer platforms
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-5.jpg" alt="An amber mechanical insect carrying a brass key across a workbench toward a wall of steel deposit-box doors, some of them open">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-5.jpg" alt="A hand lifting a USB stick from a cluttered wooden desk drawer full of tangled cables, keys, blank cards and a small external drive">
 
 What it looks like: an agent lands on a developer machine or a web server, finds keys in config files and environment variables, and uses them to move into cloud accounts, code repositories and AI providers, often faster than anyone checks the logs. Symantec expects AI keys to join browser cookies and crypto wallets as a standard target for infostealers, with resale of stolen AI access becoming its own underground business, and says many victims will discover the theft through an unexpected bill. It cites its research on an infostealer that harvested credential files for AI coding assistants. SentinelOne notes that always-on agents keep API keys and refresh tokens in plain files. The Railway case, where the attacker queried variable names for AI keys, is the same economics at platform scale.
 
@@ -178,7 +178,7 @@ Protection: use short-lived, narrowly scoped tokens instead of long-lived keys, 
 
 ### Personalized social engineering at scale
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-6.jpg" alt="A desk telephone handset off its cradle with an amber mechanical insect pulling thin threads toward an empty chair">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-6.jpg" alt="An older woman in a bright kitchen holding a smartphone to her ear with a worried expression, a laptop open on the counter beside her">
 
 SentinelOne expects more intrusions in which an AI agent runs the attacker's side of a live help desk or recruiting conversation, and says old tells like misspellings are largely gone. It cites a Gartner survey in which 41 percent of CISOs had seen a deepfake audio call used in a social engineering incident, and Mandiant data attributing nearly a quarter of cloud incidents to voice phishing.
 
@@ -192,7 +192,7 @@ Protection: give each agent its own narrow credentials, log what it does, and fo
 
 ## How to protect your own AI agents from takeover and prompt injection
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-7.jpg" alt="A teal drone inside a glass chamber reading papers passed through a slot, while the keys stay in a locked cabinet behind a steel wall">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-7.jpg" alt="A woman handing a stack of papers across an office desk to a colleague beside a laptop, with a locked metal box on a shelf behind them">
 
 Prompt injection means hidden instructions in content an agent reads. It is not solved. OpenAI says it is [unlikely to ever be fully solved](https://openai.com/index/hardening-atlas-against-prompt-injection/), Anthropic calls it [far from solved](https://www.anthropic.com/research/prompt-injection-defenses), and OWASP's agentic list says agents [cannot reliably distinguish instructions from related content](https://genai.owasp.org/download/52117/). NIST's adversarial machine learning taxonomy [lists indirect prompt injection](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf) as an attack class. So design as if it will sometimes work.
 
@@ -211,7 +211,7 @@ A typical takeover needs no software bug. An attacker hides instructions in an e
 
 ## A defensive swarm
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-8.jpg" alt="A ring of teal sentinel drones around a vault lock while two hands turn keys in two separate locks">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-8.jpg" alt="Two colleagues leaning over a laptop together in a small office, while a third person stands in the background facing a wall of small indicator lights">
 
 My proposal is to answer attacker agents with defender agents. Many cheap watcher agents monitor each system live, each on its own logs, API traffic and identity events, and flag anything that looks wrong, such as commands too fast for a human or a service account touching things it never touches. A smarter responder is then dispatched to analyze the attack and act: lock the system down, rotate keys and secrets, then check what was accessed or taken and act accordingly. Server-side changes should need two people to confirm independently, which NIST calls [dual authorization](https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-53r5.pdf). Amazon's Cairn analysis points the same way: organizations should "prioritize high-confidence detections that trigger automated response, with humans overseeing outcomes rather than reviewing every individual action." I have seen no published results from this exact design, so it is a proposal.
 
@@ -226,7 +226,7 @@ The risks are real:
 
 ## A protection plan
 
-<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-9.jpg" alt="A brass deadbolt, a hardware security key, a closed steel safe and an unplugged backup drive on a workbench">
+<img class="inline-art" src="/images/articles/ai-swarm-attacks-2027-how-to-protect-yourself-9.jpg" alt="A small business owner at a wooden desk in a back office holding a USB security key beside her laptop, with a disconnected backup drive and a small steel safe on the shelf behind her">
 
 ### For individuals
 
