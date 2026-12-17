@@ -118,6 +118,8 @@ Berg's counter is that ignoring the question carries its own danger: "I struggle
 
 On the empirical side, IEEE Spectrum reports that for now there is "no clear evidence" that training models to consider their possible consciousness encourages self-preservation, or that training them to deny it leads to deception.
 
+For the science behind these questions, see our explainers on [theories of consciousness and what each predicts about AI](/articles/theories-of-consciousness-and-what-each-predicts-about-ai/) and [what moral status is and how the criteria apply to AI](/articles/what-is-moral-status-the-criteria-philosophers-use-and-how-they-apply-to-ai/), and our report on [a method that made AI models emotionally numb](/articles/researchers-found-a-way-to-make-ai-emotionally-numb/).
+
 ## Our view
 
 This section is the editor's opinion.

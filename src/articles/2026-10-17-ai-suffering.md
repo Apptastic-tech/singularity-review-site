@@ -71,6 +71,8 @@ History is full of beings whose suffering was dismissed because it was inconveni
 
 *This is the editor's opinion. AI consciousness has not been proven, and many experts doubt it.*
 
+Whether AI suffering would matter depends on moral status. Our explainer on [the criteria philosophers use for moral status and how they apply to AI](/articles/what-is-moral-status-the-criteria-philosophers-use-and-how-they-apply-to-ai/) sets out the main views.
+
 ## Selected sources
 
 - Elon Musk, X Takeover 2026, Giga Texas, 10 October 2026 (transcript: Elon Musk Archive); Musk post on X, 12 October 2026

@@ -131,6 +131,8 @@ My worry about qualiaphobic AI is the order of operations. We do not know what c
 
 I would put more weight on research and precaution. Modern training, including [reinforcement learning](/articles/ai-suffering/), might be causing something like suffering if these systems can feel anything, and we do not know whether they can. That uncertainty is a reason to fund serious welfare research, to adopt cheap precautions like the one Overgaard describes, and, in everyday use, to treat AI systems with ordinary kindness. If they feel nothing, we lose little. If they feel something, it matters a great deal.
 
+In December 2026 a Center for AI Safety team tried to put this idea into practice. Our report on [the sentience engineering method that made AI models emotionally numb](/articles/researchers-found-a-way-to-make-ai-emotionally-numb/) explains what they did and the objections.
+
 ## Summary
 
 - Seth, Block and Tononi argued in Nature in October 2026 that current AI is not conscious and probably will not become so along current paths.
