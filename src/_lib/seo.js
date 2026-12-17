@@ -42,6 +42,8 @@ export function pageMetadata(data) {
     updated = latestModified(data.collections?.featured);
   } else if (['/about/', '/editorial-standards/'].includes(page.url)) type = 'AboutPage';
   if (page.url === '/contact/') type = 'ContactPage';
+  // Articles report their own date as the page's last change, so the sitemap carries a real lastmod for every article.
+  if (!updated && data.ogType === 'article' && page.date) updated = isoDate(page.date);
   return { title, description, type, updated, canonical: absolute(page.url, site) };
 }
 

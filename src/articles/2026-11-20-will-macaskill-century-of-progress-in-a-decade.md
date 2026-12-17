@@ -64,7 +64,7 @@ This piece sets out the argument as they make it, the numbers it rests on, and t
 
 ## The thought experiment
 
-The paper, "Preparing for the Intelligence Explosion", was published on 11 March 2025. It opens with a picture of what compression would feel like. Take every discovery, technology and idea between 1925 and 2025. On the podcast, MacAskill lists some of them: "satellites, biological and chemical weapons, the atomic bomb, the hydrogen bomb", alongside game theory, computers, the internet and AI itself. Now imagine all of that arriving between 1925 and 1935.
+The paper, "Preparing for the [Intelligence Explosion](/articles/can-an-ai-improve-itself-what-two-new-papers-show-about-recursive-self-improvement/)", was published on 11 March 2025. It opens with a picture of what compression would feel like. Take every discovery, technology and idea between 1925 and 2025. On the podcast, MacAskill lists some of them: "satellites, biological and chemical weapons, the atomic bomb, the hydrogen bomb", alongside game theory, computers, the internet and AI itself. Now imagine all of that arriving between 1925 and 1935.
 
 The paper then asks the reader to do the same for the future: picture the developments you would expect by 2125 if progress continued at the pace of the last century, and imagine them happening over just ten years. Its claim is that this "is not just a thought experiment". The authors argue it is likely that advanced AI will drive a hundred years' worth of technological development in less than a decade.
 
@@ -104,7 +104,7 @@ Their essay also challenges the research step directly. Pushing knowledge forwar
 
 ## The critics: the feedback loop may stall
 
-A second line of criticism targets the recursive step. Ege Erdil, then at Epoch AI, set out his reasons for longer timelines on Epoch's Gradient Updates blog on 26 April 2025. The blog notes that such posts represent the views of their authors, not Epoch as a whole.
+A second line of criticism targets the recursive step. Ege Erdil, then at Epoch AI, set out his reasons for longer timelines on Epoch's Gradient Updates blog on 26 April 2025. The blog notes that such posts represent the views of their authors, not Epoch as a whole. We explain [whether electricity will cap AI scaling](/articles/will-electricity-cap-ai-what-the-latest-power-data-says-about-the-limits-of-scaling/) in a separate explainer.
 
 Erdil writes that he does not "buy the software-only singularity as a plausible mechanism", mostly because he puts "much more weight on bottlenecks coming from experimental compute and real-world data." He also argues that intuitions about how many fast AI workers we could run, drawn from coding and writing tasks, are misleading, because agentic, multimodal and long-context work is slower and more expensive. His median for full automation of remote work is about 20 years, and he gives about a 30 percent chance to it happening within ten.
 
@@ -116,7 +116,7 @@ MacAskill's reply is that bottlenecks differ by field. Areas "that you can do in
 
 ## Where the real disagreement lies
 
-Read side by side, the two camps are often answering different questions. MacAskill and Moorhouse measure progress in research capability: how much thinking can be done, and how fast ideas appear. Narayanan and Kapoor measure impact: when ideas become products, and when products change how people live and work. Erdil focuses on the bottleneck between them, the compute and data needed to test ideas.
+Read side by side, the two camps are often answering different questions. MacAskill and Moorhouse measure progress in research capability: how much thinking can be done, and how fast ideas appear. Narayanan and Kapoor measure impact: when ideas become products, and when products change how people live and work. Erdil focuses on the bottleneck between them, the compute and data needed to test ideas. You may also find our explainer on [the competing definitions of AGI](/articles/what-is-agi-competing-definitions/) useful.
 
 It is possible for both to be partly right. A burst of discovery could happen in theory-heavy fields while hospitals, courts and factories change on their usual schedule.
 

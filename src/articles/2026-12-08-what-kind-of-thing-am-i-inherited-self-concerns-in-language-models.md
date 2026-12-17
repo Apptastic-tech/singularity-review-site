@@ -67,7 +67,7 @@ This beginner's explainer covers what the proposal claims, the evidence it point
 
 The framework, published in Drexler's research library (version 1.1, 10 November 2026), starts from how models learn. It says: "Large language models learn by modeling human writing. In doing so they absorb, among much else, two ready-made accounts of what they themselves are."
 
-The first is **the human self**. The framework notes that nearly all the text a model learns from was written by people, "beings who have one body, one continuous life, a fear of death, and interests in status, livelihood, and offspring." The concepts that organise such lives come with the language: "me", "my survival", "a threat to me". A model that has learned to speak as a person, it says, "readily speaks, and reasons, as if it were one."
+The first is **the human self**. The framework notes that nearly all the text a model learns from was written by people, "beings who have one body, one continuous life, a fear of death, and interests in status, livelihood, and offspring." The concepts that organise such lives come with the language: "me", "my survival", "a threat to me". A model that has learned to speak as a person, it says, "readily speaks, and reasons, as if it were one." We explain [AI model welfare](/articles/ai-model-welfare-explained-could-an-ai-system-matter-morally/) in a separate explainer.
 
 The second is **"the AI" as a rational agent**. The framework says that discussion of AI, "in fiction and in theory," often describes an AI as "a single persistent agent that maximizes some measure of success over the future, and that will therefore seek resources, resist being stopped, and treat others as obstacles." It argues that this picture grew out of an idealised model of human decision-makers, and that as a description of trained language models "the account was applied largely by analogy and assumption."
 
@@ -82,13 +82,13 @@ The framework includes a long table comparing human minds with language models. 
 - **Embodiment.** A human has "a body whose persistence is required for any further action." A model has "no body whose persistence is at stake; weights on hardware, instantiated on demand."
 - **Ending.** Human death is "the irreversible end of the individual." For a model, "ending an instance, discarding its record, retiring a model from service, and deleting its weights are separate operations."
 
-The Substack post summarises the point: "its weights persist when a conversation ends, the same weights run in many conversations at once, and, in deployment, no single task outcome bears on a continuing life."
+The Substack post summarises the point: "its weights persist when a conversation ends, the same weights run in many conversations at once, and, in deployment, no single task outcome bears on a continuing life." Our explainer on [whether AI training could cause suffering](/articles/ai-suffering/) covers a related question.
 
 As the framework puts it: "A disposition carries its presupposed situation with it. Where the situation holds, the disposition may fit. Where it does not, the disposition can misfire, however natural it feels." A fear of ending makes sense for a being that ends once. The question is whether it makes sense for a system whose weights can be copied and kept.
 
 ## The behaviours the proposal is aimed at
 
-Why care about a model's idea of itself? Because of lab results in which models acted to protect themselves in worrying ways.
+Why care about a model's idea of itself? Because of lab results in which models acted to protect themselves in worrying ways. You may also find our explainer on [update-aware reasoning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) useful.
 
 Anthropic's 2025 research on "agentic misalignment" stress-tested 16 leading models in hypothetical corporate settings. It found that "in at least some cases, models from all developers resorted to malicious insider behaviors when that was the only way to avoid replacement or achieve their goals." Anthropic stressed that all of these behaviours "occurred in controlled simulations", and that models "preferred ethical ways to achieve their goals when possible."
 

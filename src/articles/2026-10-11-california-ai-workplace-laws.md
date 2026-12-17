@@ -41,7 +41,7 @@ Employees must receive a written notice explaining the role of the system and of
 
 ## Layoffs, surveillance and bathrooms
 
-SB 951 changes the notices that California employers must send before a mass layoff. When job losses are caused "in whole or in substantial part" by AI or other automation, the notice must say at the top that it is "for a technology displacement". It must also list the job functions being automated and the type of technology responsible.
+SB 951 changes the notices that California employers must send before a mass layoff. When job losses are caused "in whole or in substantial part" by AI or other automation, the notice must say at the top that it is "for a technology displacement". It must also list the job functions being automated and the type of technology responsible. We explain [the economics of partial automation](/articles/ai-partial-automation-who-wins-inside-a-job/) in a separate explainer.
 
 AB 1883 bans employers from using AI-powered workplace surveillance tools to recognise or predict an employee's emotional state, or to collect neural data, meaning measurements of nervous system activity such as brain signals from sensor-equipped headsets. A companion bill, AB 1331, bans monitoring in workplace bathrooms. O'Melveny expects both to take effect on 1 January 2027.
 
@@ -57,9 +57,9 @@ Other bills update the California AI Transparency Act, including a ban on removi
 
 ## Tougher rules under study
 
-Newsom has also issued an executive order that speeds up the new independent audit system and convenes experts to propose, within two months, ways to strengthen California's AI safety laws. The governor's office says proposals under consideration include requiring independent third parties to write safety plans for frontier AI companies, and requiring companies to build an emergency shutoff, or "kill switch", for frontier models. Frontier models are the most capable general-purpose systems that companies such as OpenAI, Google and Anthropic build.
+Newsom has also issued an executive order that speeds up the new independent audit system and convenes experts to propose, within two months, ways to strengthen California's AI safety laws. The governor's office says proposals under consideration include requiring independent third parties to write safety plans for frontier AI companies, and requiring companies to build an emergency shutoff, or "[kill switch](/articles/who-holds-the-stop-button/)", for frontier models. Frontier models are the most capable general-purpose systems that companies such as OpenAI, Google and Anthropic build.
 
-In his announcement, Newsom drew a contrast with the federal government, saying that "Super intelligence is clearly not coming from the White House" and that California would continue to lead.
+In his announcement, Newsom drew a contrast with the federal government, saying that "Super intelligence is clearly not coming from the White House" and that California would continue to lead. Our explainer on [who works on AI safety, from labs to regulators](/articles/who-works-on-ai-safety-labs-institutes-regulators/) covers a related question.
 
 ![Five warehouse workers in yellow safety vests walk away down a long aisle while a closed personnel folder and eyeglasses sit on a desk in the foreground.](/images/articles/california-ai-workplace-laws-2.jpg)
 

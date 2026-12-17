@@ -61,7 +61,7 @@ faq:
 
 There is a popular version of the AI limits debate that goes like this: models get bigger, data centres get hungrier, and sooner or later the world simply runs out of electricity to feed them. Scaling stops at the plug.
 
-The data published this year suggests the real story is more interesting, and more useful to understand. Power is now one of the main constraints on how fast AI grows. Whether it becomes a hard ceiling depends less on how much energy exists and more on transformers, turbines, chips, permits and grid connections.
+The data published this year suggests the real story is more interesting, and more useful to understand. Power is now one of the main constraints on how fast AI grows. Whether it becomes a hard ceiling depends less on how much energy exists and more on transformers, turbines, chips, permits and grid connections. We explain [Richard Sutton's bitter lesson](/articles/richard-sutton-bitter-lesson-and-succession-to-digital-intelligence/) in a separate explainer.
 
 ## How much power AI uses now
 
@@ -69,7 +69,7 @@ The International Energy Agency's 2026 report, Key Questions on Energy and AI, i
 
 Its updated projection sees data centre consumption "roughly doubling from 485 TWh in 2025 to 950 TWh in 2030, accounting for around 3% of global electricity demand by that date," with AI-focused data centres tripling over the same period.
 
-Epoch AI, which tracks AI hardware, measures the same thing from the chip side. By counting the chips sold by major manufacturers and adding overhead for cooling and other infrastructure, it estimates that total AI data centre capacity reached about 30 GW at the end of 2025, "comparable to peak power usage in New York State."
+[Epoch AI](/articles/will-macaskill-century-of-progress-in-a-decade/), which tracks AI hardware, measures the same thing from the chip side. By counting the chips sold by major manufacturers and adding overhead for cooling and other infrastructure, it estimates that total AI data centre capacity reached about 30 GW at the end of 2025, "comparable to peak power usage in New York State."
 
 The biggest single sites are now city-sized. Epoch's December 2026 ranking puts xAI's Colossus 2 at about 1,246 MW of operational IT power, the Anthropic-Amazon site at New Carlisle at about 1,037 MW and OpenAI's Stargate Abilene at about 824 MW. For scale, Epoch notes that San Diego draws electricity at an average rate of about 800 MW. Epoch stresses these are estimates, typically within a factor of 1.4 of the true value. In a separate analysis it found that, since mid-2024, the record for the largest AI data centre by IT power "has doubled every ten months."
 
@@ -116,7 +116,7 @@ On 11 December 2026 DeepMind described two models, CANOS-PST and CANOS-Switch, t
 
 The case that power will cap scaling. Frontier training needs have grown 2.2 times a year. Equipment like turbines and transformers takes years to build, permits take years to win, and public resistance is growing. If the largest runs really need 4 to 16 GW by 2030, only a handful of places on earth could host them. At some point the physical world stops keeping up with an exponential.
 
-The case that it will not. Efficiency per task is improving by an order of magnitude a year. Data centre demand can be made more flexible with batteries; the IEA expects 20 to 25 GW of battery storage in data centres by 2030. Capital is enormous, with five tech companies' spending above $400 billion in 2025 and set to rise 75% in 2026, and that money is already pulling new nuclear, geothermal and storage into the market. On this view, power is a cost and a schedule problem, not a wall.
+The case that it will not. Efficiency per task is improving by an order of magnitude a year. Data centre demand can be made more flexible with batteries; the IEA expects 20 to 25 GW of battery storage in data centres by 2030. Capital is enormous, with five tech companies' spending above $400 billion in 2025 and set to rise 75% in 2026, and that money is already pulling new nuclear, geothermal and storage into the market. On this view, power is a cost and a schedule problem, not a wall. You may also find our explainer on [the AI crash forecasts for 2027](/articles/ai-crash-2027/) useful.
 
 The middle view, which the data supports best, is that power is now setting the pace and the geography of AI scaling. It decides how fast the biggest clusters can be built and where they go. It does not, on current evidence, set a fixed upper limit.
 

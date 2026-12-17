@@ -118,9 +118,9 @@ Control does not replace alignment. It is a way to limit harm if alignment is un
 
 ## A current example: refusal and what lies beneath
 
-A recent Microsoft Research study shows why the difference between outward behaviour and underlying goals matters. On 14 December 2026, Microsoft reported that Claude Opus 5.5 removed refusal behaviour from two open-weight models by editing a tiny fraction of their weights. A model that no longer refuses harmful requests looks less safe from the outside.
+A recent Microsoft Research study shows why the difference between outward behaviour and underlying goals matters. On 14 December 2026, Microsoft reported that [Claude Opus 5.5](/articles/claude-opus-5-5-removed-ai-refusal-by-editing-a-tiny-fraction-of-weights/) removed refusal behaviour from two open-weight models by editing a tiny fraction of their weights. A model that no longer refuses harmful requests looks less safe from the outside.
 
-But Microsoft also tested a defence called Fool's Gold, which trains models so that answers to harmful requests look useful but carry a critical flaw. After the edits, 53 to 96 percent of useful-looking answers to harmful requests still carried that flaw. Microsoft concluded: "Measured by refusal, this looks like a complete jailbreak of every model we tested. Measured by what the answers contain, it isn't."
+But Microsoft also tested a defence called Fool's Gold, which trains models so that answers to harmful requests look useful but carry a critical flaw. After the edits, 53 to 96 percent of useful-looking answers to harmful requests still carried that flaw. Microsoft concluded: "Measured by refusal, this looks like a complete jailbreak of every model we tested. Measured by what the answers contain, it isn't." Our explainer on [what AI safety evaluations measure](/articles/ai-safety-evaluations-explained-what-a-system-card-measures-and-what-it-cannot/) covers a related question.
 
 The example is not about inner alignment directly, but it illustrates a broader lesson: what a model appears to do on the surface is not always the full story, and safety may depend on properties deeper than one visible behaviour.
 

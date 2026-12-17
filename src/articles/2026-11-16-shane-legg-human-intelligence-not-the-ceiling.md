@@ -58,7 +58,7 @@ faq:
 
 Shane Legg is a co-founder of DeepMind, now Google DeepMind, and is credited with popularising the term artificial general intelligence, or AGI: an AI that is not built for one task but can do many. He has a short, blunt answer to a question many people treat as philosophy. Is human intelligence the upper limit of what is possible? "I think absolutely not," he said on the Google DeepMind podcast with Hannah Fry in December 2025.
 
-The question is back in the news. On 11 November the University of Auckland, where Legg studied, announced that he will give a public lecture titled "AGI Incoming" on 4 December, and repeated his long-standing forecast. A 61-second clip of the key passage was posted on 15 November to the Singularity Clips channel. This article lays out the argument and what Legg says still has to happen.
+The question is back in the news. On 11 November the University of Auckland, where Legg studied, announced that he will give a public lecture titled "AGI Incoming" on 4 December, and repeated his long-standing forecast. A 61-second clip of the key passage was posted on 15 November to the Singularity Clips channel. This article lays out the argument and what Legg says still has to happen. You may also find our explainer on [what AI risk numbers like p(doom) mean](/articles/the-coin-flip/) useful.
 
 {% youtubePlayer "https://www.youtube.com/shorts/-o76ZIq0o6k", "Shane Legg: human intelligence is not the upper limit. A 61-second Short from the Singularity Clips channel.", "/images/articles/shane-legg-human-intelligence-not-the-ceiling-short.jpg" %}
 
@@ -76,7 +76,7 @@ In 2007 Legg and Marcus Hutter proposed a formal definition of machine intellige
 
 On humans, the same paper is cautious and surprisingly modest: "Perhaps the amount of universal machine intelligence that a human has is not that high compared to some machine learning algorithms? It is difficult to know without experimental results."
 
-The Google DeepMind paper "Levels of AGI", first posted in 2023, revised in 2025 and co-written by Legg, turns the idea into a scale. Its top level, Level 5 "Superhuman", means outperforming 100 percent of humans. The paper says this already exists for narrow tasks: it lists AlphaFold, AlphaZero and Stockfish as Level 5 narrow systems. The general version, artificial superintelligence, it marks as "not yet achieved". So the ceiling claim has two parts. For individual tasks, machines have already passed the best humans. The question is whether one system can do that across the board.
+The Google DeepMind paper "[Levels of AGI](/articles/what-is-agi-competing-definitions/)", first posted in 2023, revised in 2025 and co-written by Legg, turns the idea into a scale. Its top level, Level 5 "Superhuman", means outperforming 100 percent of humans. The paper says this already exists for narrow tasks: it lists AlphaFold, AlphaZero and Stockfish as Level 5 narrow systems. The general version, artificial superintelligence, it marks as "not yet achieved". So the ceiling claim has two parts. For individual tasks, machines have already passed the best humans. The question is whether one system can do that across the board.
 
 ## What it would take
 
@@ -110,7 +110,7 @@ This is opinion. Legg's argument is strong on one point and weaker on others.
 
 It is strong on possibility. Nothing in neuroscience or physics suggests that the human brain sits at the maximum for intelligence, and Legg's own 2007 paper treats humans as just one agent among many. The orders-of-magnitude comparison is a fair way to show how much raw room there is.
 
-It is weaker as a prediction. Headroom in watts and hertz is not the same as headroom in intelligence. A data centre running 10 billion cycles a second does not yet reason better than a person who runs at 100, and Legg himself says the missing pieces are algorithmic. The numbers are also his spoken estimates, not measurements, and he is the co-founder and chief AGI scientist of a company that is building these systems. That does not make him wrong, but his timelines deserve the weight of any insider's forecast.
+It is weaker as a prediction. Headroom in watts and hertz is not the same as headroom in intelligence. A data centre running 10 billion cycles a second does not yet reason better than a person who runs at 100, and Legg himself says the missing pieces are algorithmic. The numbers are also his spoken estimates, not measurements, and he is the co-founder and chief AGI scientist of a company that is building these systems. That does not make him wrong, but his timelines deserve the weight of any insider's forecast. We explain [Will MacAskill's 'century of progress in a decade' argument](/articles/will-macaskill-century-of-progress-in-a-decade/) in a separate explainer.
 
 I would give more weight to the testable parts of what he says. He proposes a way to find out: build a large suite of tasks where typical human performance is known, then, if an AI passes, let a team spend months probing it for a cognitive task people can do and it cannot. If they cannot find one, "most practical purposes, we're there". That is a falsifiable standard, which is rarer than it should be in this debate.
 

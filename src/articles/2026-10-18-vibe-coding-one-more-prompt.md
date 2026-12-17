@@ -84,7 +84,7 @@ draft: false
 
 "Agentic coding is like a slot machine," the veteran engineer Steve Yegge wrote in June 2025. Each request, he said, is "a pull of the lever." Good results bring dopamine, he said, bad ones adrenaline, and together they create "the core addictive pull."
 
-He was talking about vibe coding. Andrej Karpathy coined the term in February 2025 for building software by describing what we want in plain words and letting an AI write it, until we "forget that the code even exists." Tools like Cursor, Claude Code, Codex, Replit and Lovable made it routine. Since then, a lot of the people using them have reached for the same comparison.
+He was talking about [vibe coding](/articles/what-is-vibe-coding/). Andrej Karpathy coined the term in February 2025 for building software by describing what we want in plain words and letting an AI write it, until we "forget that the code even exists." Tools like Cursor, Claude Code, Codex, Replit and Lovable made it routine. Since then, a lot of the people using them have reached for the same comparison.
 
 It is worth taking seriously, and worth being clear about. This is a comparison drawn by users and by gambling science. Nobody has measured it for coding.
 
@@ -108,7 +108,7 @@ The near miss may be the closest match. Vibe coding rarely fails outright. It al
 
 ## One more pull, all night
 
-Then there is speed. Results come in minutes, so the next pull is always close. Abhishek Ray, who teaches Claude Code workshops, logged 2,835 sessions in ten weeks and kept missing sleep: "I wanted to see the output. One more prompt. One more check." Yegge needed a nightly escape plan to get his laptop shut by 2am. Now agents can run on their own, so the machine never stops. Ray started agents before taking his son to the park, and one X user wrote in September of going to sleep while "15+ Claude code sessions keep running."
+Then there is speed. Results come in minutes, so the next pull is always close. Abhishek Ray, who teaches Claude Code workshops, logged 2,835 sessions in ten weeks and kept missing sleep: "I wanted to see the output. One more prompt. One more check." Yegge needed a nightly escape plan to get his laptop shut by 2am. Now agents can run on their own, so the machine never stops. Ray started agents before taking his son to the park, and one X user wrote in September of going to sleep while "15+ Claude code sessions keep running." You may also find our explainer on [Anthropic's AI agents outworking its staff](/articles/anthropic-agents-outwork-staff/) useful.
 
 ## Money in the machine
 
@@ -120,7 +120,7 @@ A slot machine produces nothing. A coding agent often produces working software.
 
 ## What we know
 
-Research on vibe coding specifically is still missing. The closest is an August 2026 preprint surveying 119 software practitioners about AI chatbots at work: more than half often spent more time with the tools than intended, yet their written answers "rarely indicated loss of control." A 2024 study in Taiwan showed that problem use of ChatGPT can be measured, and it rose with usage time.
+Research on vibe coding specifically is still missing. The closest is an August 2026 preprint surveying 119 software practitioners about AI chatbots at work: more than half often spent more time with the tools than intended, yet their written answers "rarely indicated loss of control." A 2024 study in Taiwan showed that problem use of ChatGPT can be measured, and it rose with usage time. We explain [what AI agents can and cannot do](/articles/ai-agents-explained-what-they-can-and-cannot-do/) in a separate explainer.
 
 ## Our survey
 

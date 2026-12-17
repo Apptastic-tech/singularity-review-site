@@ -55,7 +55,7 @@ This is an explainer for beginners. We tell you what the experiments did, what t
 
 The Stanford Encyclopedia of Philosophy puts it this way: introspection "is a means of learning about one's own currently ongoing, or perhaps very recently past, mental states or processes." You can learn about your mind in other ways, it notes, such as watching your face in a mirror or reading a brain scan, but it is "generally thought that you can also learn about your mind introspectively, in a way that no one else can." Few would call it introspection, the entry says, if you learn you are angry by seeing your expression in a mirror. Then it adds a caution: "No simple characterization is widely accepted."
 
-That caution is the first thing to remember. If philosophers cannot agree on the human case, a test for machines has to be an agreed procedure, not a definition.
+That caution is the first thing to remember. If philosophers cannot agree on the human case, a test for machines has to be an agreed procedure, not a definition. Our explainer on [AI model welfare](/articles/ai-model-welfare-explained-could-an-ai-system-matter-morally/) covers a related question.
 
 ## The experiment, in plain language
 
@@ -107,7 +107,7 @@ On the first question, we think the honest position today is uncertainty, leanin
 
 We also think the measurement problem deserves more attention than the headline question. Decisions about AI safety and [AI welfare](/articles/qualiaphobic-ai-should-we-build-machines-that-cannot-be-conscious/) increasingly rest on claims about what models prefer or avoid, and if the instruments are not validated those claims float. Funding work like the calibration study, where the answer is known in advance, seems to us a better investment than another round of confident interpretation.
 
-Finally, because we do not know whether AI systems have experiences, we think it is sensible to keep studying the question, and to treat AI systems kindly in the meantime. That is a low-cost position that does not depend on settling the debate. It is our opinion, not a finding of any study above.
+Finally, because we do not know whether AI systems have experiences, we think it is sensible to keep studying the question, and to treat AI systems kindly in the meantime. That is a low-cost position that does not depend on settling the debate. It is our opinion, not a finding of any study above. You may also find our explainer on [whether AI training could cause suffering](/articles/ai-suffering/) useful.
 
 ## Summary
 

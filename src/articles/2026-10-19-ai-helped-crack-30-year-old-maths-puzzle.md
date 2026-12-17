@@ -37,7 +37,7 @@ draft: false
 
 In 1995 the French mathematician Étienne Ghys made a bold guess about chaos. More than thirty years later, two mathematicians have proved it in an important case, and they did not do it alone. Much of the exploring was done by an AI model, and the finished proof was checked not by a referee with a red pen but by a machine.
 
-On 15 October, Shanghai AI Lab announced that Disheng Xu, a professor at Great Bay University and a visiting scholar at the lab, and Jiesong Zhang of KTH Royal Institute of Technology in Stockholm had settled Ghys's conjecture in complex dimension three, working with the lab's research model, Intern-S2.
+On 15 October, Shanghai AI Lab announced that Disheng Xu, a professor at Great Bay University and a visiting scholar at the lab, and Jiesong Zhang of KTH Royal Institute of Technology in Stockholm had settled Ghys's conjecture in complex dimension three, working with the lab's research model, Intern-S2. We explain [whether AI can do new mathematics](/articles/can-ai-do-new-mathematics-what-the-erdos-problems-record-shows/) in a separate explainer.
 
 ## The puzzle, in plain words
 
@@ -63,11 +63,11 @@ That division of labour is the interesting part. The AI was not a calculator and
 
 A new proof in pure mathematics usually waits months or years for experts to read it closely. This one got an extra test first. A Peking University team led by Bin Dong and Ruochuan Liu translated the paper's four main theorems into Lean, a program that checks every logical step of a proof and refuses anything that does not follow.
 
-The lab says the job took about five days, used up to 100 AI agents working at once and produced about 550,000 lines of Lean code. Where the existing libraries lacked the background results the paper relied on, the team had to build them. Human experts then checked that the formal statements really said what the paper claims.
+The lab says the job took about five days, used up to 100 AI agents working at once and produced about 550,000 lines of Lean code. Where the existing libraries lacked the background results the paper relied on, the team had to build them. Human experts then checked that the formal statements really said what the paper claims. Our explainer on [how Claude cracked the NIST curve seed mystery](/articles/nist-curve-seeds-claude/) covers a related question.
 
 ## What it does not show
 
-There are honest limits. The paper is a preprint on arXiv and has not yet been through peer review. Three of the four checked theorems take one classic result, a 1969 theorem by Hsiang and Wall about the rigidity of certain shapes, as a given rather than re-proving it in Lean. The conjecture is still open in higher dimensions in general. And the main accounts so far come from the lab itself and state broadcaster CGTN, not from independent mathematicians.
+There are honest limits. The paper is a preprint on arXiv and has not yet been through [peer review](/articles/openai-math-manuscripts-flood/). Three of the four checked theorems take one classic result, a 1969 theorem by Hsiang and Wall about the rigidity of certain shapes, as a given rather than re-proving it in Lean. The conjecture is still open in higher dimensions in general. And the main accounts so far come from the lab itself and state broadcaster CGTN, not from independent mathematicians.
 
 The paper's own declaration is careful about credit. Zhang writes that he used an internal version of Intern-S2 "to assist in developing the mathematical ideas and arguments presented in this paper through multiple rounds of dialogue," and that he "has independently verified all mathematical arguments and takes full responsibility for the manuscript."
 

@@ -58,7 +58,7 @@ faq:
 
 AGI, short for artificial general intelligence, is the most used and least agreed term in AI. Labs name it as their goal, investors price it, and critics say it is a moving target. Yet when you put the main definitions side by side, they are not measuring the same thing. One counts economic work. One rates performance across tasks. One gives a psychometric score. One asks how quickly a system learns something new. This explainer sets them out, shows where they disagree, and ends with a short checklist for reading any claim that AGI is near, here, or far away.
 
-On 16 November we looked at [Shane Legg's](/articles/shane-legg-human-intelligence-not-the-ceiling/) argument that human intelligence is not the ceiling, and his own forecast. This piece is the reference guide behind that debate: what people actually mean when they use the word.
+On 16 November we looked at [Shane Legg's](/articles/shane-legg-human-intelligence-not-the-ceiling/) argument that human intelligence is not the ceiling, and his own forecast. This piece is the reference guide behind that debate: what people actually mean when they use the word. Our explainer on [recursive self-improvement](/articles/can-an-ai-improve-itself-what-two-new-papers-show-about-recursive-self-improvement/) covers a related question.
 
 ## Where the term came from
 
@@ -92,7 +92,7 @@ In October 2025 a group of 33 authors led by Dan Hendrycks published "A Definiti
 
 To make that measurable, the authors borrow from human psychology. They use the Cattell-Horn-Carroll theory of cognitive abilities, which they describe as the most empirically validated model of human cognition, and split general intelligence into ten domains, each weighted equally at 10 percent: general knowledge, reading and writing, mathematical ability, on-the-spot reasoning, working memory, long-term memory storage, long-term memory retrieval, visual processing, auditory processing and speed.
 
-Applied to current models, the framework produces a single score. The paper reports GPT-4 at 27 percent and GPT-5 at 57 percent. It also describes the profile as "jagged". Models are strong in knowledge, reading and writing, and maths, but weak in what the authors call foundational cognitive machinery. Long-term memory storage, which they describe as the ability to continually learn, scores near zero.
+Applied to current models, the framework produces a single score. The paper reports GPT-4 at 27 percent and GPT-5 at 57 percent. It also describes the profile as "jagged". Models are strong in knowledge, reading and writing, and maths, but weak in what the authors call foundational cognitive machinery. Long-term memory storage, which they describe as the ability to continually learn, scores near zero. We explain [Richard Sutton's bitter lesson](/articles/richard-sutton-bitter-lesson-and-succession-to-digital-intelligence/) in a separate explainer.
 
 This is the most concrete definition on the list. It is also the most dependent on its choices: which ten domains, which tests, and the decision to weight them equally.
 

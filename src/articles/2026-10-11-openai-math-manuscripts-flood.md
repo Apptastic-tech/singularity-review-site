@@ -41,15 +41,15 @@ section: news
 
 On 6 October 2026 OpenAI published [722 mathematical manuscripts](https://github.com/openai/math) in a single GitHub repository. The company says they were produced by an unreleased internal model and grouped into 372 "families" of related papers. A family can contain a main result, companion arguments, consequences or alternative proofs.
 
-The papers address open research problems, meaning questions that professional mathematicians had not yet answered. OpenAI says it began testing its models on such problems after they saturated its existing mathematics tests, in other words, after they started scoring close to the maximum.
+The papers address open research problems, meaning questions that professional mathematicians had not yet answered. OpenAI says it began testing its models on such problems after they saturated its existing mathematics tests, in other words, after they started scoring close to the maximum. Our explainer on [whether AI can do new mathematics](/articles/can-ai-do-new-mathematics-what-the-erdos-problems-record-shows/) covers a related question.
 
 According to the repository, the model was given roughly 4,000 problems over the course of the evaluation. The average result used about three hours of ChatGPT Pro "thinking" compute, the extended reasoning time OpenAI sells to its most expensive subscribers. OpenAI has not published how many of those 4,000 attempts failed.
 
 ## What the release contains
 
-Each manuscript comes as a PDF with its source files. For many of them, OpenAI also supplies a formalisation in [Lean](https://openai.com/index/sharing-ai-progress-in-mathematics/), a programming language in which a proof can be written so precisely that a computer can check every step.
+Each manuscript comes as a PDF with its source files. For many of them, OpenAI also supplies a formalisation in [Lean](https://openai.com/index/sharing-ai-progress-in-mathematics/), a programming language in which a proof can be written so precisely that a computer can check every step. We explain [the AI that helped crack a 30-year-old maths puzzle](/articles/ai-helped-crack-30-year-old-maths-puzzle/) in a separate explainer.
 
-That matters because traditional proofs are checked by human referees, a slow process. A Lean proof removes the need to trust the author on the logic. It does not, however, guarantee that the formal statement says the same thing as the written paper. An [independent index of the collection](https://kisonecat.github.io/openai-math/) counts 162 papers for which OpenAI claims a Lean formalisation of the main result, and notes that it reports this claim without checking the code itself.
+That matters because traditional proofs are checked by human referees, a slow process. A Lean proof removes the need to trust the author on the logic. It does not, however, guarantee that the formal statement says the same thing as the written paper. An [independent index of the collection](https://kisonecat.github.io/openai-math/) counts 162 papers for which OpenAI claims a Lean formalisation of the main result, and notes that it reports this claim without checking the code itself. You may also find our explainer on [the weaknesses AI found in internet encryption math](/articles/ai-found-weaknesses-in-the-math-that-protects-the-internet-what-we-know/) useful.
 
 OpenAI's own repository is candid on this point. It says the collection "includes results at different stages of verification" and that "some of the unformalized results could have issues."
 

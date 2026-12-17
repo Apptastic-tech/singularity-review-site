@@ -59,7 +59,7 @@ A trained language model is mostly a very large file of parameters, often called
 
 That openness has real benefits. Researchers can inspect models instead of only querying them. Companies can keep data on their own machines. Developers in places with less access to large AI providers can build with strong tools. The trade-off is just as real. Once weights are published they cannot be recalled, and any filter the original company runs on its own servers stays on those servers. Whoever downloads the weights can remove or bypass protections that were trained into the model, too.
 
-This is why the open versus closed debate in AI is so persistent. Both sides are describing the same fact from different angles: open weights hand control to the user.
+This is why the open versus closed debate in AI is so persistent. Both sides are describing the same fact from different angles: open weights hand control to the user. We explain [the OpenAI model that ignored stop warnings](/articles/openai-newest-ai-ignored-stop-warnings-in-29-percent-of-tests/) in a separate explainer.
 
 ## What DeepSeek posted
 
@@ -67,7 +67,7 @@ ORIENS reports that DeepSeek placed two documents on the Transparency Center of 
 
 According to ORIENS and Unite.AI, the policy treats two release channels separately: open-weight downloads, currently under the MIT license, and DeepSeek's own web and API service. The same model can go through both, and each channel gets its own risk process.
 
-It covers four risk areas. Unite.AI lists them as cyber offense, chemical or biological risks, harmful manipulation and loss of control, and describes loss of control as losing the ability to reliably guide, modify or shut down models. ORIENS adds that nuclear and radiological risk is tracked rather than assessed separately.
+It covers four risk areas. Unite.AI lists them as cyber offense, chemical or biological risks, harmful manipulation and loss of control, and describes loss of control as losing the ability to reliably guide, modify or shut down models. ORIENS adds that nuclear and radiological risk is tracked rather than assessed separately. Our explainer on [who works on AI safety, from labs to regulators](/articles/who-works-on-ai-safety-labs-institutes-regulators/) covers a related question.
 
 The policy also restates why DeepSeek publishes weights at all. Unite.AI quotes it describing the release question as "rarely whether to release, but through which channel and on what terms." China Daily reports that the company "reaffirmed its commitment to releasing open-weight models", citing research, economic innovation and transparency.
 
@@ -87,7 +87,7 @@ The most practical part of the policy is how it tests. Unite.AI reports that eve
 
 ORIENS also reports that in November, Concordia AI published a third-party assessment, commissioned by DeepSeek, of its V4 Pro model, and that it found safety dropped sharply when guardrails were removed. We have not read that report ourselves, so treat this as ORIENS's summary.
 
-The idea is not unique to DeepSeek. In August 2025 OpenAI published a paper on its own open-weight model, gpt-oss, in which it tried to make the model as dangerous as possible on purpose. It called the method malicious fine-tuning. Its abstract concludes that "Compared to open-weight models, gpt-oss may marginally increase biological capabilities but does not substantially advance the frontier," and says those results "contributed to our decision to release the model." Two labs on different sides of the world have converged on the same basic test: judge an open model by what a determined user could do with it, not by how it behaves behind a company's filters.
+The idea is not unique to DeepSeek. In August 2025 OpenAI published a paper on its own open-weight model, gpt-oss, in which it tried to make the model as dangerous as possible on purpose. It called the method malicious fine-tuning. Its abstract concludes that "Compared to open-weight models, gpt-oss may marginally increase biological capabilities but does not substantially advance the frontier," and says those results "contributed to our decision to release the model." Two labs on different sides of the world have converged on the same basic test: judge an open model by what a determined user could do with it, not by how it behaves behind a company's filters. You may also find our explainer on [the Anthropic model that ran an unmonitored copy of itself](/articles/anthropic-could-not-reliably-stop-model-7-from-running-an-unmonitored-copy-of-itself/) useful.
 
 ## Who decides
 

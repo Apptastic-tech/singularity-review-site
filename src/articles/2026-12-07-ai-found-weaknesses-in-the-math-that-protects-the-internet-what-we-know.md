@@ -69,7 +69,7 @@ For years the main worry has been quantum computers. NIST's post-quantum project
 
 ## What Anthropic published on 30 November
 
-Anthropic's formal-math repository holds four papers on lattice problems and a Lean 4 formalization of their results. The README is direct about authorship: "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+Anthropic's formal-math repository holds four papers on lattice problems and a Lean 4 formalization of their results. The README is direct about authorship: "The results were discovered by an internal research Claude model. The formalization was written by AI models." You may also find our explainer on [OpenAI's 722 maths papers in one day](/articles/openai-math-manuscripts-flood/) useful.
 
 Lean is a proof assistant, a program that checks every logical step of a proof. According to the README, 132 main theorem statements and 190 further statements are checked by a tool called Comparator, and the main build "takes a little over an hour on 12 cores". The README also lists what a reader still has to trust, including that "the statements say what the papers say", which it leaves "for the reader to judge".
 
@@ -90,7 +90,7 @@ Its recommendations are practical rather than alarmed: continue the move to post
 
 The joint statement is a separate matter. It says that "while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet." It adds that the findings "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public," and that they are "unrelated to Anthropic's recent papers on lattice cryptography."
 
-In other words, the lattice papers are about post-quantum methods and are public. The private findings concern some of the cryptography in use today, and the statement says the newer standards "rely on different math principles that do not share the same weaknesses."
+In other words, the lattice papers are about post-quantum methods and are public. The private findings concern some of the cryptography in use today, and the statement says the newer standards "rely on different math principles that do not share the same weaknesses." We explain [how Claude cracked the NIST curve seed mystery](/articles/nist-curve-seeds-claude/) in a separate explainer.
 
 The companies say they reported the weaknesses to the US government and consulted on "what to disclose and when". Both say they are moving their own systems to post-quantum cryptography "from several years out to the first half of 2027", and that they "are not publishing our methods or exact discovery timelines."
 
@@ -102,7 +102,7 @@ There is one reason the timeline still matters. Shafi Goldwasser, a Turing Award
 
 ## What we could not verify
 
-The private findings cannot be checked from outside. The labs give no description of which systems are affected, how the weaknesses were found or how much computing they need, and they say they will not publish methods or timelines. We could not open the US government announcement that the joint statement links to, so we rely on the companies' own description of it. We have not run the Lean build ourselves. Our summary of the lattice result follows the README and the CIRG assessment, not our own reading of the proofs.
+The private findings cannot be checked from outside. The labs give no description of which systems are affected, how the weaknesses were found or how much computing they need, and they say they will not publish methods or timelines. We could not open the US government announcement that the joint statement links to, so we rely on the companies' own description of it. We have not run the Lean build ourselves. Our summary of the lattice result follows the README and the CIRG assessment, not our own reading of the proofs. Our explainer on [whether AI can do new mathematics](/articles/can-ai-do-new-mathematics-what-the-erdos-problems-record-shows/) covers a related question.
 
 ## The editor's view
 

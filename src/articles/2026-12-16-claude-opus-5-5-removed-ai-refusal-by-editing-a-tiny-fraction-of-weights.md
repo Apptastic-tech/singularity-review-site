@@ -114,11 +114,11 @@ The study has limits that matter for reading the headline.
 
 ## Why it matters
 
-The result touches two debates in AI safety. The first is about open weights: once a model's weights are public, its safety training can be modified by whoever holds them. The second is about how safety is measured. If a model's refusal can be removed by changing a fraction of a percent of its weights, then counting refusals alone may say little about how safe a modified model is.
+The result touches two debates in AI safety. The first is about [open weights](/articles/open-weights-with-a-safety-gate-what-deepseeks-new-release-policy-says/): once a model's weights are public, its safety training can be modified by whoever holds them. The second is about how safety is measured. If a model's refusal can be removed by changing a fraction of a percent of its weights, then counting refusals alone may say little about how safe a modified model is.
 
 Microsoft draws a similar conclusion: "Low refusal alone doesn't mean a defense failed; defenses should be judged by what useful-looking answers actually contain."
 
-For more on how researchers think about making AI systems behave as intended, see our explainers on AI alignment and on AI safety evaluations, published alongside this story.
+For more on how researchers think about making AI systems behave as intended, see our explainers on AI alignment and on [AI safety evaluations](/articles/ai-safety-evaluations-explained-what-a-system-card-measures-and-what-it-cannot/), published alongside this story.
 
 ## Editor's view
 

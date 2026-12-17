@@ -93,7 +93,7 @@ To test the theory, the authors used large language models to score how core eac
 
 Their finding is that occupations whose core was exposed to automation in 1980 to 2019 "experienced wage compression and declining mean wages relative to others, the two hallmarks of commoditization." Occupations whose periphery was exposed "experienced rising wage dispersion and gains in relative mean wages, in line with winner-takes-all." The results hold when they control for full automation.
 
-The authors are careful about how much weight this can bear. In their concluding remarks they write: "This evidence is preliminary, since we lack panel data on incumbents, and a sharper test is an important area for future research."
+The authors are careful about how much weight this can bear. In their concluding remarks they write: "This evidence is preliminary, since we lack panel data on incumbents, and a sharper test is an important area for future research." Our explainer on [the competing definitions of AGI](/articles/what-is-agi-competing-definitions/) covers a related question.
 
 ## What it predicts for AI
 
@@ -107,7 +107,7 @@ In plain terms, the model suggests that in jobs like programming and writing, AI
 
 ## Early signs in French job data
 
-A separate study offers a window into what this might look like in practice. In a CESifo working paper dated 7 December 2026, economists Andreescu and Maurin use French administrative data on job postings, applications and hires to study what happened to jobs that required IT skills before ChatGPT.
+A separate study offers a window into what this might look like in practice. In a CESifo working paper dated 7 December 2026, economists Andreescu and Maurin use French administrative data on job postings, applications and hires to study what happened to jobs that required IT skills before ChatGPT. We explain [Anthropic's AI agents outworking its staff](/articles/anthropic-agents-outwork-staff/) in a separate explainer.
 
 Their main findings, relative to occupations that required no IT skills:
 
@@ -118,7 +118,7 @@ Their main findings, relative to occupations that required no IT skills:
 
 This is strikingly close to what a commoditization story would predict: a skill that used to be a barrier matters less, more people can credibly apply, and the premium does not rise. The authors also find their results hold when excluding the information and communication technology sector, and that the declines are genuine breaks in trend rather than a return to pre-pandemic levels.
 
-They end with an open question rather than a verdict: future research "will need to determine whether this new stage in AI development will exacerbate or, conversely, mitigate the labor market trends highlighted in this study."
+They end with an open question rather than a verdict: future research "will need to determine whether this new stage in AI development will exacerbate or, conversely, mitigate the labor market trends highlighted in this study." You may also find our explainer on [the AI crash forecasts for 2027](/articles/ai-crash-2027/) useful.
 
 ## The case against reading too much into this
 

@@ -47,13 +47,13 @@ Scorpions sting at least 1.2 million people a year. More than 3,250 of them die,
 
 ![A horse in a dim wooden stable with a blood collection bag taped to its neck, a handler's hands steadying the halter](/images/articles/ai-designed-scorpion-binders-2.jpg)
 
-On 20 October, Anthropic published what happened when five people with almost no background in biology asked an AI to do something about that.
+On 20 October, Anthropic published what happened when five people with almost no background in biology asked an AI to do something about that. We explain [the CRISPR-like pattern Claude spotted](/articles/claude-art-crispr-like-pattern/) in a separate explainer.
 
 ## Who did this, and why
 
 The five work at Citrini Research, an investment research firm that writes about stocks. In June they went looking for an area the market had given up on, settled on life sciences, and ran into a problem: the experts they called disagreed about everything. Some said AI had never produced an important drug and never would. Others said it would cure disease within five years. So the firm decided to find out by doing it, and budgeted 200,000 dollars of its own money.
 
-Their reasoning was blunt. If a group with no drug development experience could design a molecule that did something real in a test tube, then something had genuinely changed. Without AI, they write, there was no chance this group would design anything that worked at all.
+Their reasoning was blunt. If a group with no drug development experience could design a molecule that did something real in a test tube, then something had genuinely changed. Without AI, they write, there was no chance this group would design anything that worked at all. Our explainer on [OpenAI's MedChemBench drug-discovery benchmark](/articles/openai-medchembench-drug-discovery-benchmark/) covers a related question.
 
 Anthropic's life sciences team agreed to help. Because Citrini wanted an internal research model more capable than the public one, and because asking an AI to design molecules that bind neurotoxins trips a biosecurity filter, the prompting had to happen in person, on Anthropic's machines, in its offices. A questionnaire of more than 60 security questions made that clear.
 
@@ -63,7 +63,7 @@ Over a day in Anthropic's offices, the team used Claude to write a prompt for Cl
 
 Then they pressed enter and went home.
 
-Over the next 64 hours, the model searched structure databases, picked the toxin structures to work from, chose which amino acid positions to target, set its own quality thresholds, decided how heavily to lean on each of 12 design tools, and generated 318,484 candidate proteins. It discarded any that resembled a toxin or a known protein, then predicted the shape of 553,052 design and toxin pairs together. The run used more than 10,000 GPU hours and spawned hundreds of sub-agents.
+Over the next 64 hours, the model searched structure databases, picked the toxin structures to work from, chose which amino acid positions to target, set its own quality thresholds, decided how heavily to lean on each of 12 design tools, and generated 318,484 candidate proteins. It discarded any that resembled a toxin or a known protein, then predicted the shape of 553,052 design and toxin pairs together. The run used more than 10,000 GPU hours and spawned hundreds of sub-agents. You may also find our explainer on [AlphaFold Kinome](/articles/alphafold-kinome-maps-the-switches-inside-our-cells/) useful.
 
 It also sent email. At the team's request, and under supervision, Claude wrote to a procurement scientist at the lab that would build the proteins, asking a numbered list of questions about which construct formats the lab could physically make. The messages said Claude had written them. It paused part of the design work until the answers came back hours later, then carried on using what it had learned.
 

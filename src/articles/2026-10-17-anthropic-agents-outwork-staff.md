@@ -42,7 +42,7 @@ The method matters. Agent time counts runtime, including thinking and tool use, 
 
 ![A long corridor of empty waiting-room chairs outside an interview room, one thin resume folder left on a single chair, cold morning light](/images/articles/anthropic-agents-outwork-staff-2.jpg)
 
-The most quoted number is about who gets hired. The share of junior technical hires at Anthropic fell from 27% to 9%. The share of junior staff in technical departments slipped from 21% to 14% since early 2025. Postings for junior roles dropped especially fast after December 2025.
+The most quoted number is about who gets hired. The share of junior technical hires at Anthropic fell from 27% to 9%. The share of junior staff in technical departments slipped from 21% to 14% since early 2025. Postings for junior roles dropped especially fast after December 2025. You may also find our explainer on [the economics of partial automation](/articles/ai-partial-automation-who-wins-inside-a-job/) useful.
 
 According to the report, managers started talking about lower demand for junior engineers in January 2026, once the teams leaning hardest on Claude found that writing code and finding bugs could be handed off. One person described a new model's boost for performance engineers as something that "basically overnight changed what we were looking for." By April, engineering and research teams had deemphasized hiring for lower band technical positions, and around a third of machine learning managers and a fifth of software managers said they were hiring less because of AI.
 
@@ -56,7 +56,7 @@ Non-technical staff changed too. As agents spread, lawyers processed more contra
 
 ## Now the humans are the bottleneck
 
-All that speed has a cost: attention. Interactive Claude sessions spend about 80% of their time idle, waiting for a human to reply. For non-technical teams, simply reading everything their agents produce would take more than half the work week. One engineer described facing "an army of Claudes, with every one asking for my attention," and compared it to babysitting kids who treat an unopened juice box and a cut finger as equal emergencies.
+All that speed has a cost: attention. Interactive Claude sessions spend about 80% of their time idle, waiting for a human to reply. For non-technical teams, simply reading everything their agents produce would take more than half the work week. One engineer described facing "an army of Claudes, with every one asking for my attention," and compared it to babysitting kids who treat an unopened juice box and a cut finger as equal emergencies. Our explainer on [the competing definitions of AGI](/articles/what-is-agi-competing-definitions/) covers a related question.
 
 So people are turning into managers of machines. "Meta-work," like writing specs for multi-agent runs, setting one agent to review another, and building monitoring dashboards, rose from 10% of employees' Claude sessions in fall 2025 to 22% in spring 2026. Written standing instructions for agents grew from a few hundred in July 2025 to 8,500 a year later. Meanwhile meetings went up, not down: the median employee spends 20% more time in them than a year ago.
 
@@ -70,4 +70,4 @@ A companion report compared Anthropic employees with a Morning Consult survey of
 
 Anthropic says it has set up an early warning system to flag jobs at risk of disruption and is prioritizing moving people into new internal roles. Employees with at least a year at the company were 50% more likely to switch departments each month in 2026 than in 2025. But the authors are blunt that none of this helps the people who are never hired in the first place, and they call for government policy on retraining and income support.
 
-The biggest caveat is the one the report makes itself: Anthropic is an AI lab with fast revenue growth, deep AI adoption and widespread employee stock ownership. It is not a typical employer. Still, if the company closest to the technology is quietly cutting its junior pipeline while its agents clock six hours for every human one, it is a signal worth watching.
+The biggest caveat is the one the report makes itself: Anthropic is an AI lab with fast revenue growth, deep [AI adoption](/articles/ai-crash-2027/) and widespread employee stock ownership. It is not a typical employer. Still, if the company closest to the technology is quietly cutting its junior pipeline while its agents clock six hours for every human one, it is a signal worth watching.

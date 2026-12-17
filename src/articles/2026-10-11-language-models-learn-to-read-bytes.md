@@ -27,7 +27,7 @@ updated: "2026-10-11T16:23:00Z"
 section: news
 ---
 
-Ask a chatbot how many times the letter "r" appears in a long word and it may still get the answer wrong. The reason is not a lack of intelligence in the usual sense. It is that most language models never see letters at all.
+Ask a chatbot how many times the letter "r" appears in a long word and it may still get the answer wrong. The reason is not a lack of intelligence in the usual sense. It is that most [language models](/articles/how-large-language-models-are-trained/) never see letters at all.
 
 Before text reaches a model, a component called a tokenizer chops it into tokens: common words, pieces of words or punctuation, drawn from a fixed vocabulary that usually holds between 30,000 and 300,000 entries. The model then works with token numbers rather than characters. This is efficient, but it leaves models partly blind to spelling, sensitive to small typing variations and less effective in languages the vocabulary handles poorly.
 
@@ -43,7 +43,7 @@ The new work, which the authors call "byteification", starts from a model that h
 
 The front end groups bytes into patches of varying length. A small component called a boundary predictor decides where each patch should end. It is allowed to look one byte ahead, which the authors found makes its decisions far more accurate. Each patch is then passed to the large original model, which does most of the reasoning, much as it previously handled tokens.
 
-Training happens in two stages. First, only the new parts are trained so that they learn to imitate the original model's behaviour while the original stays frozen. Then the whole system is trained together. In total the process used 49.1 billion tokens of training data, which the authors put at less than 1% of a typical pretraining budget.
+Training happens in two stages. First, only the new parts are trained so that they learn to imitate the original model's behaviour while the original stays frozen. Then the whole system is trained together. In total the process used 49.1 billion tokens of training data, which the authors put at less than 1% of a typical pretraining budget. We explain [why interpretability research is changing course](/articles/from-reverse-engineering-to-monitoring-why-interpretability-research-is-changing-course/) in a separate explainer.
 
 The team released several converted models. Bolmo 7B and Bolmo 1B come from Ai2's own open Olmo models. To show the method is not tied to one family, they also built Bwen 8B from Alibaba's Qwen3 and Blama 8B from Meta's Llama 3.
 
@@ -51,7 +51,7 @@ The team released several converted models. Bolmo 7B and Bolmo 1B come from Ai2'
 
 ## What the results show
 
-According to the paper, Bolmo 7B outperforms BLT 7B, the earlier byte-level model of similar size, by 16.5 percentage points on a set of science, technology, engineering and maths tests. The converted models come close to the token-based models they started from on most tasks, with slight drops in some categories. Bwen 8B, built on the stronger Qwen3 model, sometimes surpassed its source. All of them improved strongly on character understanding, the kind of task where token-based models stumble.
+According to the paper, Bolmo 7B outperforms BLT 7B, the earlier byte-level model of similar size, by 16.5 percentage points on a set of science, technology, engineering and maths tests. The converted models come close to the token-based models they started from on most tasks, with slight drops in some categories. Bwen 8B, built on the stronger Qwen3 model, sometimes surpassed its source. All of them improved strongly on character understanding, the kind of task where token-based models stumble. You may also find our explainer on [recursive self-improvement](/articles/can-an-ai-improve-itself-what-two-new-papers-show-about-recursive-self-improvement/) useful.
 
 The results on programming were mixed. On code tests that count how often the first answer is correct, Bolmo was clearly worse than a token-based model trained on the same data. When it was given 16 attempts and judged on whether any one succeeded, it did better. The authors caution against reading this as proof that byte models produce more varied answers.
 

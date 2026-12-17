@@ -154,7 +154,7 @@ In Anthropic's internal research evaluation, a multi-agent setup using Claude Op
 
 The gain was not free. Anthropic has reported that its multi-agent research system can consume roughly fifteen times as many tokens as ordinary chat. Collective intelligence is expensive.
 
-But it opens a second direction for scaling AI. For most of the modern AI era, making a model more intelligent meant changing the model itself: more data, more compute, better reinforcement learning and larger training runs.
+But it opens a second direction for scaling AI. For most of the modern AI era, making a model more intelligent meant changing the model itself: more data, more compute, better [reinforcement learning](/articles/ai-suffering/) and larger training runs.
 
 Now there is another lever. Take the model you already have and give it more time. Give it dozens of independent context windows. Let many copies explore the same problem from different directions. Give them tools, persistent memory and communication. Allow them to create specialists and verify one another's discoveries.
 
@@ -168,11 +168,11 @@ Training a new frontier model requires enormous infrastructure, capital and time
 
 If the problem is valuable enough, more existing intelligence can simply be thrown at it: more agents, more time, more parallel attempts, more memory, more organization.
 
-There is no public evidence that this explains OpenAI's recent decisions around reinforcement learning. OpenAI has attributed its temporary slowdown to safety and security concerns following the Hugging Face incident and the rapidly increasing cybersecurity capabilities of its newest systems.
+There is no public evidence that this explains OpenAI's recent decisions around reinforcement learning. OpenAI has attributed its temporary slowdown to safety and security concerns following the Hugging Face incident and the rapidly increasing cybersecurity capabilities of its newest systems. You may also find our explainer on [the OpenAI model that ignored stop warnings](/articles/openai-newest-ai-ignored-stop-warnings-in-29-percent-of-tests/) useful.
 
 The company temporarily paused some reinforcement-learning work in August, though its largest run was later restarted.
 
-The broader shift remains. There are now at least two ways to scale frontier intelligence. We can make the individual mind better, or we can make the society of minds better. The second path may have much further to run than most people currently appreciate.
+The broader shift remains. There are now at least two ways to scale frontier intelligence. We can make the individual mind better, or we can make the society of minds better. The second path may have much further to run than most people currently appreciate. We explain [the fight over what superintelligence should look like](/articles/one-mind-or-a-trillion/) in a separate explainer.
 
 ## Why this deserves to be called a collective mind
 

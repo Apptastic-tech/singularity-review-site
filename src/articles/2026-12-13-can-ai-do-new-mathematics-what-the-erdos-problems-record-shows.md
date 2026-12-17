@@ -75,7 +75,7 @@ In January 2026 a Google DeepMind team published a case study in which they used
 
 Amateurs ran into the same wall. Quanta tells the story of Kevin Barreto and Liam Price, two people in their early twenties who started feeding Erdős problems to public models. On Christmas morning 2025, Barreto posted what he believed was the first fully autonomous AI solution to Problem 333. Hours later another user pointed out that Erdős himself had resolved it in a 1977 paper. "As someone who has fallen for this twice now, it's quite gut-wrenching," Barreto wrote. By 4 January 2026 they had used GPT-5.2 Pro to solve Problem 728, and this time nobody could find prior work.
 
-Big companies stumbled too. The CMS Notes essay "After Leiden," by the mathematician Ilia Binder, recalls that months before OpenAI's big result, executives at the company had claimed on social media that its system had solved ten Erdős problems, "a claim withdrawn within days when it turned out to consist largely of rediscovering known results."
+Big companies stumbled too. The CMS Notes essay "After Leiden," by the mathematician Ilia Binder, recalls that months before OpenAI's big result, executives at the company had claimed on social media that its system had solved ten Erdős problems, "a claim withdrawn within days when it turned out to consist largely of rediscovering known results." Our explainer on [how Claude cracked the NIST curve seed mystery](/articles/nist-curve-seeds-claude/) covers a related question.
 
 None of this was worthless. Finding a buried answer is real scholarship, and it cleaned up the list. But it was not the same as new mathematics.
 
@@ -107,7 +107,7 @@ Bloom told Quanta: "We're seeing a lot more of these 100- to 200-page papers tha
 
 The mathematical community's answer so far is the Leiden Declaration on Artificial Intelligence and Mathematics, published on 2 June and, according to CMS Notes, endorsed within a day by the International Mathematical Union. Binder summarises its remedies as: disclose the use of AI, keep publishing in peer-reviewed journals, and require that a result be checkable without proprietary access. "A proof that only a paid model can verify is not a proof the community owns," he writes.
 
-The technical answer is formal verification. In proof assistants such as Lean, a computer checks every step. Binder reports that the unit distance disproof was formalised in Lean within a week of its announcement, and fully formalised within five weeks by another machine that wrote more than a million lines of Lean in three weeks. "Verification is becoming cheap," he writes. Barreto and Price used a similar tool, Harmonic's Aristotle, to certify their Problem 728 proof.
+The technical answer is [formal verification](/articles/ai-helped-crack-30-year-old-maths-puzzle/). In proof assistants such as Lean, a computer checks every step. Binder reports that the unit distance disproof was formalised in Lean within a week of its announcement, and fully formalised within five weeks by another machine that wrote more than a million lines of Lean in three weeks. "Verification is becoming cheap," he writes. Barreto and Price used a similar tool, Harmonic's Aristotle, to certify their Problem 728 proof.
 
 That points to an interesting future: AI that produces results, and separate machines that check them, with humans deciding what matters and why.
 
@@ -131,4 +131,4 @@ This is the editor's opinion, not a statement of fact.
 
 I think 2026 will be remembered as the year AI started doing real mathematics. Not because of any one percentage, but because people who have no reason to flatter a company, Gowers, Tsimerman, Tao and Binder among them, looked closely at the results and said they were real.
 
-I also think the mathematicians have the right instinct about what comes next. Disclose what the machine did. Keep proofs checkable by anyone. Treat understanding as the goal. If that becomes the norm, AI will not replace mathematicians. It will give more people, like Barreto, Price and van Doorn, a way into problems that used to be closed to them, and it will give professionals more time for the questions that matter.
+I also think the mathematicians have the right instinct about what comes next. Disclose what the machine did. Keep proofs checkable by anyone. Treat understanding as the goal. If that becomes the norm, AI will not replace mathematicians. It will give more people, like Barreto, Price and van Doorn, a way into problems that used to be closed to them, and it will give professionals more time for the questions that matter. We explain [OpenAI's 722 maths papers in one day](/articles/openai-math-manuscripts-flood/) in a separate explainer.

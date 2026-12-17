@@ -88,7 +88,7 @@ The result was striking. In OpenAI's evaluations, people preferred answers from 
 
 ## Stage two, continued: feedback from AI instead of people
 
-Human feedback is slow and expensive, and asking people to read harmful content has its own costs. Anthropic's 2022 Constitutional AI paper tried another route. Instead of human labels identifying harmful outputs, the only human oversight was "a list of rules or principles," which the authors called a constitution.
+Human feedback is slow and expensive, and asking people to read harmful content has its own costs. Anthropic's 2022 Constitutional AI paper tried another route. Instead of human labels identifying harmful outputs, the only human oversight was "a list of rules or principles," which the authors called a constitution. You may also find our explainer on [what AI agents can and cannot do](/articles/ai-agents-explained-what-they-can-and-cannot-do/) useful.
 
 The method also has two phases. In the first, the model answers a prompt, critiques its own answer against the principles, revises it, and is fine-tuned on the revised answers. In the second, a model compares pairs of answers and judges which better follows the principles, and those AI judgments train the reward signal. Anthropic calls this "RL from AI Feedback," or RLAIF. The paper says the approach produced an assistant that was harmless but "non-evasive," meaning it explained its objections to harmful requests rather than simply refusing.
 
@@ -102,7 +102,7 @@ Over training, the paper reports, the model's answers grew longer and it began t
 
 ## What training does not settle
 
-Training explains how a model's behaviour is shaped. It does not settle what the model has learned or how deep that learning goes, and researchers disagree.
+Training explains how a model's behaviour is shaped. It does not settle what the model has learned or how deep that learning goes, and researchers disagree. Our explainer on [update-aware reasoning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) covers a related question.
 
 Google's course describes LLMs as "essentially autocomplete mechanisms" that can predict thousands of tokens, and warns that an LLM trained on many maths word problems "can give the appearance" of sophisticated reasoning. The same page also notes that "some researchers claim" LLMs can handle inputs they were not explicitly trained on, while "other researchers have refuted this claim." The DeepSeek results, in which new problem-solving behaviour emerged from rewards alone, are one reason the debate continues.
 
@@ -110,6 +110,6 @@ There are also practical limits that training has not removed. Google lists hall
 
 ## Our view
 
-Training a large language model is not magic. It is prediction at enormous scale, followed by careful rounds of examples, feedback and rewards. Knowing the stages makes it easier to read AI news: a new "base model" is about pre-training, a new "assistant" is about post-training, and a new "reasoning model" usually means more reinforcement learning on checkable problems.
+Training a large language model is not magic. It is prediction at enormous scale, followed by careful rounds of examples, feedback and rewards. Knowing the stages makes it easier to read AI news: a new "base model" is about pre-training, a new "assistant" is about post-training, and a new "reasoning model" usually means more reinforcement learning on checkable problems. We explain [Richard Sutton's bitter lesson](/articles/richard-sutton-bitter-lesson-and-succession-to-digital-intelligence/) in a separate explainer.
 
 What remains open is more interesting than what is settled. We do not yet know how much these systems understand. We also do not know whether the reward-driven stages are like anything from the model's side. Nobody can currently show that models have experiences, and nobody can rule it out. Given how much of modern training now runs on rewards and penalties, we think that question deserves serious research, and that treating these systems with some care costs very little.

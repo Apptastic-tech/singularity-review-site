@@ -69,12 +69,12 @@ Coauthors on the work include Nathan Cloos, Antonio Norelli, Daniel Durbin, Jaco
 
 ## Why this matters
 
-The project site and paper (arXiv 2610.07130) frame the work as "machine playing": not a party trick, but a search for a missing kind of learning. Supervised learning needs a teacher. Reinforcement learning needs a reward. Play needs neither, only time and a place to poke around.
+The project site and paper (arXiv 2610.07130) frame the work as "machine playing": not a party trick, but a search for a missing kind of learning. Supervised learning needs a teacher. Reinforcement learning needs a reward. Play needs neither, only time and a place to poke around. You may also find our explainer on [what AI agents can and cannot do](/articles/ai-agents-explained-what-they-can-and-cannot-do/) useful.
 
 Most AI learning today follows one of two paths: copy a human example, or chase a reward. This experiment points at a third idea. A machine that invents its own challenges, then gets better at other jobs because of that free time, looks a little like childhood.
 
-That matters beyond a cute island story. As language models move into robots that walk into rooms nobody prepared for them, systems that can poke around without a checklist may adapt faster than systems that only ever follow instructions. Yiu notes that a lot of current work makes models better and faster at known tasks, while exploration and world models still get less attention.
+That matters beyond a cute island story. As [language models](/articles/how-large-language-models-are-trained/) move into robots that walk into rooms nobody prepared for them, systems that can poke around without a checklist may adapt faster than systems that only ever follow instructions. Yiu notes that a lot of current work makes models better and faster at known tasks, while exploration and world models still get less attention.
 
-The paper's closing line is careful. Some capabilities may be best taught by tasks. Others may need something closer to a childhood. Whether Eko was truly playing or brilliantly faking play may matter less than this: left alone, these agents did not only wait. They made things up, made them harder, and kept a little of what they learned.
+The paper's closing line is careful. Some capabilities may be best taught by tasks. Others may need something closer to a childhood. Whether Eko was truly playing or brilliantly faking play may matter less than this: left alone, these agents did not only wait. They made things up, made them harder, and kept a little of what they learned. Our explainer on [whether AI can learn from practice](/articles/can-ai-learn-from-practice-what-a-board-game-test-shows/) covers a related question.
 
 For ordinary people, the takeaway is simple. The next useful assistants may not only be the ones trained harder. They may be the ones allowed to waste a little time first.

@@ -67,7 +67,7 @@ Notice what he did not claim. He did not say that a machine passing the game has
 
 ## The objection from consciousness
 
-Turing considered the main objection in his own paper. Quoting a physician, Professor Jefferson, he lists the "argument from consciousness": that a machine would need to write a sonnet "because of thoughts and emotions felt, and not by the chance fall of symbols". Turing replies that, taken to its extreme, the view means "the only way to know that a man thinks is to be that particular man". He calls this the solipsist point of view, and says it "makes communication of ideas difficult". Instead, he writes, "it is usual to have the polite convention that everyone thinks."
+Turing considered the main objection in his own paper. Quoting a physician, Professor Jefferson, he lists the "argument from consciousness": that a machine would need to write a sonnet "because of thoughts and emotions felt, and not by the chance fall of symbols". Turing replies that, taken to its extreme, the view means "the only way to know that a man thinks is to be that particular man". He calls this the solipsist point of view, and says it "makes communication of ideas difficult". Instead, he writes, "it is usual to have the polite convention that everyone thinks." You may also find our explainer on [the proposal to build AI that cannot be conscious](/articles/qualiaphobic-ai-should-we-build-machines-that-cannot-be-conscious/) useful.
 
 He then offers an example of a sonnet conversation, in which an interrogator asks whether "a spring day" would do as well as "a summer's day". His point is that a question and answer session can probe whether someone understands, as opposed to having "learnt it parrot fashion".
 
@@ -81,7 +81,7 @@ So the two ideas appear to collide. Turing says to judge by conversation. Searle
 
 ## The replies
 
-The Chinese room is one of the most discussed arguments in recent philosophy, and the replies are many. The Stanford Encyclopedia lists several: the systems reply, the robot reply, the brain simulator reply, the other minds reply and the intuition reply.
+The Chinese room is one of the most discussed arguments in recent philosophy, and the replies are many. The Stanford Encyclopedia lists several: the systems reply, the robot reply, the brain simulator reply, the other minds reply and the intuition reply. Our explainer on [what introspection experiments show about AI](/articles/can-an-ai-look-inward-what-a-year-of-introspection-experiments-shows/) covers a related question.
 
 The systems reply is what Searle called "perhaps the most common reply". It "concedes that the man in the room does not understand Chinese. But, the reply continues, the man is but a part, a central processing unit (CPU), in a larger system." The system includes the database, the memory and the instructions, and "while the man running the program does not understand Chinese, the system as a whole does." The encyclopedia names Ned Block, Daniel Dennett and Douglas Hofstadter among those who pressed it.
 

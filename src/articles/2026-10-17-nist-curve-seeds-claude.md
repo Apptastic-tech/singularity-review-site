@@ -42,7 +42,7 @@ For a quarter of a century, one string of hex sat at the heart of internet secur
 
 When NIST standardized its elliptic curves in FIPS 186-2 in 2000, each curve came with a "seed." The seed is hashed, and the hash sets one of the curve's coefficients. The idea is that a random-looking seed proves nobody hand-picked a curve with hidden weaknesses. The catch: the seeds themselves came from the NSA with no account of how they were chosen. That gap fed years of suspicion that the agency could have shopped for seeds that produced curves only it knew how to break.
 
-The best story on record came from NSA mathematician Jerry Solinas, who said in 2015 that the seeds were hashes of a joke phrase, something like "Give Bob and Jerry a raise." He did not remember the details, and no archive turned up. Solinas died in 2023. Cryptographer Filippo Valsorda put up a bounty for anyone who could find the real origin. Several people, including Anthropic staff, chased the passphrase and came up empty.
+The best story on record came from NSA mathematician Jerry Solinas, who said in 2015 that the seeds were hashes of a joke phrase, something like "Give Bob and Jerry a raise." He did not remember the details, and no archive turned up. Solinas died in 2023. Cryptographer Filippo Valsorda put up a bounty for anyone who could find the real origin. Several people, including Anthropic staff, chased the passphrase and came up empty. Our explainer on [whether AI can do new mathematics](/articles/can-ai-do-new-mathematics-what-the-erdos-problems-record-shows/) covers a related question.
 
 ## What Claude did differently
 
@@ -54,13 +54,13 @@ Because this generator runs backward as easily as forward, Claude stepped each r
 
 ## Verified, not just claimed
 
-Two things make this more than a neat story. First, Anthropic published short code that regenerates all the seeds from those timestamps. A 160-bit match from a 32-bit starting value plus a small index does not happen by coincidence, ten times over. Second, Valsorda, who ran the bounty, reimplemented the method in Go and confirmed it. The team claimed the full bounty on October 15. Choosing to donate it to ISRG, the nonprofit behind Let's Encrypt, tripled the prize to $36,864.
+Two things make this more than a neat story. First, Anthropic published short code that regenerates all the seeds from those timestamps. A 160-bit match from a 32-bit starting value plus a small index does not happen by coincidence, ten times over. Second, Valsorda, who ran the bounty, reimplemented the method in Go and confirmed it. The team claimed the full bounty on October 15. Choosing to donate it to ISRG, the nonprofit behind Let's Encrypt, tripled the prize to $36,864. You may also find our explainer on [the AI that helped crack a 30-year-old maths puzzle](/articles/ai-helped-crack-30-year-old-maths-puzzle/) useful.
 
 ## What it means for backdoor fears
 
 Strong claim: this is not a break. Anthropic says plainly that there is no new attack, no weakness and nothing anyone needs to change. If anything, it argues the curves are cleaner than critics feared.
 
-The sharper point comes from Valsorda. A 2017 technique described by Daniel Bernstein and Tanja Lange would have needed about 70 bits of freedom in choosing a seed to target a hypothetical class of weak curves. With seeds pinned to a clock and a short run of candidates, the NSA would have had about 30 bits of freedom at most, even being generous. That is not enough to aim for weak curves or plant a backdoor only the agency could use. Valsorda now says he would personally recommend the NIST curves over Curve25519, just as the industry starts moving to post-quantum signatures.
+The sharper point comes from Valsorda. A 2017 technique described by Daniel Bernstein and Tanja Lange would have needed about 70 bits of freedom in choosing a seed to target a hypothetical class of weak curves. With seeds pinned to a clock and a short run of candidates, the NSA would have had about 30 bits of freedom at most, even being generous. That is not enough to aim for weak curves or plant a backdoor only the agency could use. Valsorda now says he would personally recommend the NIST curves over Curve25519, just as the industry starts moving to post-quantum signatures. We explain [the weaknesses AI found in internet encryption math](/articles/ai-found-weaknesses-in-the-math-that-protects-the-internet-what-we-know/) in a separate explainer.
 
 ## What is still unexplained
 

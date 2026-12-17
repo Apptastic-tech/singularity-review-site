@@ -76,7 +76,7 @@ His conclusion has two parts. First, general-purpose methods that keep scaling m
 
 ## The next step: from human data to experience
 
-Sutton and David Silver have also published a note titled "Welcome to the Era of Experience," a preprint of a chapter for the MIT Press book *Designing an Intelligence*. It applies the same thinking to today's language models.
+Sutton and David Silver have also published a note titled "Welcome to the Era of Experience," a preprint of a chapter for the MIT Press book *Designing an Intelligence*. It applies the same thinking to today's [language models](/articles/how-large-language-models-are-trained/).
 
 They argue that training on large amounts of human-generated data has produced remarkable generality, but that "in key domains such as mathematics, coding, and science, the knowledge extracted from human data is rapidly approaching a limit." Most high-quality data sources, they write, have been or soon will be consumed. They also argue that valuable new insights, such as new theorems or scientific breakthroughs, lie beyond what existing human data can capture.
 
@@ -109,7 +109,7 @@ He encourages people to think positively about it. In his framing, designed inte
 
 Sutton's bitter lesson has had a prominent challenger from the start. Within days of the essay, roboticist Rodney Brooks wrote "A Better Lesson," saying: "I think Sutton is wrong for a number of reasons."
 
-Brooks points out that the very essence of the convolutional networks behind image labelling is that humans designed the front end to handle the idea that objects can appear anywhere in the frame. He argues that human intelligence does not vanish from the process. It moves, into network architectures, training setups and the labels that encode what we want the system to learn. "It is sleight of hand," he writes, "in moving the human intellectual work to somewhere else."
+Brooks points out that the very essence of the convolutional networks behind image labelling is that humans designed the front end to handle the idea that objects can appear anywhere in the frame. He argues that [human intelligence](/articles/shane-legg-human-intelligence-not-the-ceiling/) does not vanish from the process. It moves, into network architectures, training setups and the labels that encode what we want the system to learn. "It is sleight of hand," he writes, "in moving the human intellectual work to somewhere else."
 
 He also raises cost, including the computation only very large companies can afford and a significant carbon footprint for some machine-learning problems. He argues the better lesson is "that we have to take into account the total cost of any solution."
 

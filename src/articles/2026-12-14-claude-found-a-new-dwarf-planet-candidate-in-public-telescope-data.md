@@ -37,7 +37,7 @@ faq:
 
 In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune was found in 1846 after Urbain Le Verrier predicted where to look. Today the large bodies of our solar system are mostly known, and the search has moved to smaller worlds, dwarf planets, many of them faint and far beyond Neptune.
 
-On 8 December 2026, Anthropic published an account of an unusual addition to that search. A new dwarf planet candidate turned up in public telescope archives in November, found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Koblischke describes how he found one with Claude. "Until recently," Anthropic writes, "Koblischke had never searched for a dwarf planet."
+On 8 December 2026, Anthropic published an account of an unusual addition to that search. A new dwarf planet candidate turned up in public telescope archives in November, found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Koblischke describes how he found one with Claude. "Until recently," Anthropic writes, "Koblischke had never searched for a dwarf planet." We explain [how Claude cracked the NIST curve seed mystery](/articles/nist-curve-seeds-claude/) in a separate explainer.
 
 ## Why new dwarf planets are rare
 
@@ -70,7 +70,7 @@ One detection is not enough, because trying so many paths produces convincing fl
 
 Koblischke contacted two specialists, Matt Holman and Mario Jurić. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was strong evidence, because that image had not been used to calculate the orbit, and Subaru measured the position far more precisely than TESS. Koblischke submitted the measurements to the Minor Planet Center, the International Astronomical Union's clearinghouse for such discoveries.
 
-From its brightness and distance, the candidate is estimated to be 700 to 900 kilometres across, depending on how reflective its surface is. That is about one-third the diameter of Pluto. At its farthest from the Sun, it is nearly twice as far out as Pluto.
+From its brightness and distance, the candidate is estimated to be 700 to 900 kilometres across, depending on how reflective its surface is. That is about one-third the diameter of Pluto. At its farthest from the Sun, it is nearly twice as far out as Pluto. You may also find our explainer on [whether AI can do new mathematics](/articles/can-ai-do-new-mathematics-what-the-erdos-problems-record-shows/) useful.
 
 ## One object, two discoveries
 
@@ -86,7 +86,7 @@ Koblischke writes that his prompt "was simple enough that someone outside astron
 
 He also gives a sense of what remains. Extrapolating from known objects, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way's bright band, and probably more within it.
 
-His closing reflection draws a historical parallel: "It was said that Urbain Le Verrier was the man who discovered a planet 'with the point of his pen' when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours." He adds that AI is enabling scientists to search existing datasets more widely and quickly, and asks how many significant discoveries are sitting in unexplored archives.
+His closing reflection draws a historical parallel: "It was said that Urbain Le Verrier was the man who discovered a planet 'with the point of his pen' when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours." He adds that AI is enabling scientists to search existing datasets more widely and quickly, and asks how many significant discoveries are sitting in unexplored archives. Our explainer on [the CRISPR-like pattern Claude spotted](/articles/claude-art-crispr-like-pattern/) covers a related question.
 
 ## What could shape future developments
 

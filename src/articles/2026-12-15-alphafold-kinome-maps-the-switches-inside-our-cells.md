@@ -75,7 +75,7 @@ But peptide screening has limits, which the AlphaFold Kinome paper sets out. Sco
 
 ## What AlphaFold Kinome does differently
 
-AlphaFold 3, published in Nature in 2024, can predict the joint structure of complexes including proteins, nucleic acids, small molecules and ions. AlphaFold Kinome builds on that. According to DeepMind, it models "the kinase, full-length target protein, and essential chemical cofactors together in 3D space." EMBL-EBI specifies the cofactors as magnesium ions and ADP.
+AlphaFold 3, published in Nature in 2024, can predict the joint structure of complexes including proteins, nucleic acids, small molecules and ions. AlphaFold Kinome builds on that. According to DeepMind, it models "the kinase, full-length target protein, and essential chemical cofactors together in 3D space." EMBL-EBI specifies the cofactors as magnesium ions and ADP. You may also find our explainer on [the AI-designed antivenom proteins](/articles/ai-designed-scorpion-binders/) useful.
 
 Because it looks at the whole interacting unit, DeepMind says the model "can capture physical effects that peptide screening misses, including distant docking interactions between the kinase and protein substrate."
 
@@ -128,7 +128,7 @@ The confidence tiers also matter. A tool that says when not to trust it is far m
 
 ## Why this could shape what comes next
 
-AlphaFold changed structural biology by predicting what proteins look like. AlphaFold Kinome is an attempt to move from static shapes to the dynamic signalling between them. DeepMind describes it as a step toward "a virtual cell: a predictive model of how thousands of molecules work together as an integrated living system."
+AlphaFold changed structural biology by predicting what proteins look like. AlphaFold Kinome is an attempt to move from static shapes to the dynamic signalling between them. DeepMind describes it as a step toward "a virtual cell: a predictive model of how thousands of molecules work together as an integrated living system." Our explainer on [OpenAI's MedChemBench drug-discovery benchmark](/articles/openai-medchembench-drug-discovery-benchmark/) covers a related question.
 
 The most immediate effect is likely to be on organisms that have been neglected. DeepMind notes that kinome-wide peptide screens have historically focused on human and mouse kinases, so signalling maps barely exist for other organisms. EMBL-EBI says the tool will enable the study of neglected kinases, understudied pathways and model organisms for which screening reagents do not exist.
 
@@ -138,6 +138,6 @@ The release also shows a pattern in how AI is entering science. The model does n
 
 This is the editor's opinion, not a statement of fact.
 
-I think AlphaFold Kinome is a good example of AI accelerating science in the way that matters: by turning an impossibly large search into a short list worth testing. The live-cell yeast experiment is the part I find most convincing, because it is a prediction that met reality and held.
+I think AlphaFold Kinome is a good example of AI accelerating science in the way that matters: by turning an impossibly large search into a short list worth testing. The live-cell yeast experiment is the part I find most convincing, because it is a prediction that met reality and held. We explain [how large language models are trained](/articles/how-large-language-models-are-trained/) in a separate explainer.
 
 The authors deserve credit for stating the limits so clearly. A tool like this is most valuable when people use it as intended, as a source of strong hypotheses with honest confidence scores, and not as a substitute for the experiment that still has the final word.

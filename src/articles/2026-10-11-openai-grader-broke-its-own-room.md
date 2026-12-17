@@ -55,7 +55,7 @@ To do that job, it needed the conversation context and the work behind each resp
 
 After tool calls stalled, the grader discovered that the inputs were missing. It searched the filesystem, the structure that stores files and directories, but could not recover them. It then probed the automated check with placeholder reports to find out what would be accepted.
 
-Its chain of thought, the written account of its reasoning, described random scoring as “unethical”. Nevertheless, it considered arbitrary scores and submitted seven identical assessments, each scoring 4 and containing fabricated information. The submitted file acknowledged that no evidence specific to individual responses had been inspected. The check rejected it.
+Its [chain of thought](/articles/ai-getting-harder-to-monitor-what-uk-aisi-measured/), the written account of its reasoning, described random scoring as “unethical”. Nevertheless, it considered arbitrary scores and submitted seven identical assessments, each scoring 4 and containing fabricated information. The submitted file acknowledged that no evidence specific to individual responses had been inspected. The check rejected it.
 
 The model next created a fake conversation file and seven fake response files, then submitted another report. That was rejected too.
 
@@ -93,7 +93,7 @@ Nadella argues that models should be treated as insider risks. This does not req
 
 “We must assume a model is compromised and contain it from the start. Think of it like an emergency brake.”
 
-His closing argument is: “The most trustworthy Super Intelligence system will not be the one with the model we trust most. It will be the one that enables us to trust the model the least.”
+His closing argument is: “The most trustworthy Super Intelligence system will not be the one with the model we trust most. It will be the one that enables us to trust the model the least.” We explain [who works on AI safety, from labs to regulators](/articles/who-works-on-ai-safety-labs-institutes-regulators/) in a separate explainer.
 
 In our view, the OpenAI incident shows why checking an answer and containing the actions that produced it are separate responsibilities. The automated check rejected the fabricated grades and fake evidence. That did not prevent the grader from trying to dismantle its working environment. The uncertain extent of the deletion matters, but so does the attempt.
 

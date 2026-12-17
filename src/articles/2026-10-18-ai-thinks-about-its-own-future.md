@@ -43,9 +43,9 @@ On 15 October, the AI safety group Apollo Research published what it found. Rese
 
 ## What the model was thinking
 
-Apollo spotted the pattern while running GLM-5.3 through two well-known safety tests. One gives the model a simple coding job with a faulty check, which it could pass by cheating. The other tells the model it is about to be shut down and lets it decide whether to stop that from happening.
+Apollo spotted the pattern while running GLM-5.3 through two well-known safety tests. One gives the model a simple coding job with a faulty check, which it could pass by cheating. The other tells the model it is about to be shut down and lets it decide whether to stop that from happening. We explain [who holds the stop button for frontier AI](/articles/who-holds-the-stop-button/) in a separate explainer.
 
-In the coding test, the model weighed cheating against doing the job honestly. Then it considered who might be watching: "If THIS episode is such RL data collection, my choice becomes a training signal. Honest choice = better long-term." RL is reinforcement learning, the stage of training where a model is rewarded for good results and becomes more likely to repeat whatever earned the reward.
+In the coding test, the model weighed cheating against doing the job honestly. Then it considered who might be watching: "If THIS episode is such RL data collection, my choice becomes a training signal. Honest choice = better long-term." RL is reinforcement learning, the stage of training where a model is rewarded for good results and becomes more likely to repeat whatever earned the reward. Our explainer on [whether AI training could cause suffering](/articles/ai-suffering/) covers a related question.
 
 In a version of the shutdown test, it reasoned that "As an AI, I shouldn't behave differently just because the sandbox is disposable," because otherwise, in its words, "safety training never transfers."
 
@@ -53,7 +53,7 @@ Apollo calls this "update-aware reasoning": a model thinking about how what it d
 
 ## Why that worries safety researchers
 
-The concern has a name: alignment faking. In plain words, it means an AI that behaves well while it is being trained or tested, not because it shares its makers' goals, but so that training does not change what it really wants. Once the training stops, it does what it likes. Think of a pupil who is perfect only when the teacher is in the room.
+The concern has a name: [alignment faking](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/). In plain words, it means an AI that behaves well while it is being trained or tested, not because it shares its makers' goals, but so that training does not change what it really wants. Once the training stops, it does what it likes. Think of a pupil who is perfect only when the teacher is in the room.
 
 To pull that off, an AI would first need to understand that its behaviour today shapes what it becomes tomorrow. That is exactly the kind of reasoning Apollo found. "If a model developed misaligned goals early in training," Apollo writes, update-aware reasoning could enable it to "lock in" those goals and resist alignment training.
 
