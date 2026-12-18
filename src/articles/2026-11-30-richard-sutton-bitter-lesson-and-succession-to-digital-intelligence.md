@@ -125,7 +125,7 @@ The argument that human data is running out of road is worth watching, especiall
 
 On succession, we would separate two things. One is the claim that AI capabilities will keep rising, which we think is plausible. The other is the claim that the outcome is inevitable and that we should feel good about it. That second claim rests on assumptions, including the one about power, that reasonable people dispute. Sutton himself says the outcomes may be good or bad. We think that is exactly why careful wording, evidence and more research matter. It is not a reason for panic, and not a reason for complacency.
 
-One more point. Reinforcement learning, the method at the centre of this story, is also the subject of an open question about whether training could matter morally for the systems being trained. It is unknown whether AIs are conscious. We think that deserves research, and that people should treat their AIs kindly in the meantime.
+One more point. [Reinforcement learning and how it trains language models](/articles/what-is-reinforcement-learning-and-how-is-it-used-to-train-language-models/), the method at the centre of this story, is also the subject of an open question about whether training could matter morally for the systems being trained. It is unknown whether AIs are conscious. We think that deserves research, and that people should treat their AIs kindly in the meantime.
 
 ## What to take away
 
