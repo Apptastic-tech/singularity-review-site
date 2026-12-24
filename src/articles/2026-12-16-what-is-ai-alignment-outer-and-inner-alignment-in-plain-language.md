@@ -114,7 +114,7 @@ The paper "AI Control: Improving Safety Despite Intentional Subversion", by Redw
 
 In their setup, a powerful but untrusted model writes code, and protocols use a weaker trusted model or limited human review to catch problems. In one protocol, called trusted editing, a weaker model rates how suspicious the code is and edits suspicious parts before submission.
 
-Control does not replace alignment. It is a way to limit harm if alignment is uncertain.
+Control does not replace alignment. It is a way to limit harm if alignment is uncertain. Our explainer on [what AI control is and why labs plan for models that might try to subvert them](/articles/what-is-ai-control-why-labs-plan-for-models-that-might-try-to-subvert-them/) covers the idea, its main protocols and its limits.
 
 ## A current example: refusal and what lies beneath
 

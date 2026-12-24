@@ -117,7 +117,7 @@ Put together, the picture has a few clear features.
 - **Names and mandates keep changing.** Several of these bodies have been renamed or refocused in the past two years, which is a sign of how young the field still is.
 
 
-For the ideas behind much of this work, see our explainers on [what AI alignment means](/articles/what-is-ai-alignment-outer-and-inner-alignment-in-plain-language/) and [what AI safety evaluations measure](/articles/ai-safety-evaluations-explained-what-a-system-card-measures-and-what-it-cannot/), and our report on [Claude Opus 5.5 removing refusal behaviour with tiny weight edits](/articles/claude-opus-5-5-removed-ai-refusal-by-editing-a-tiny-fraction-of-weights/).
+For the ideas behind much of this work, see our explainers on [what AI alignment means](/articles/what-is-ai-alignment-outer-and-inner-alignment-in-plain-language/) and [what AI safety evaluations measure](/articles/ai-safety-evaluations-explained-what-a-system-card-measures-and-what-it-cannot/), and our report on [Claude Opus 5.5 removing refusal behaviour with tiny weight edits](/articles/claude-opus-5-5-removed-ai-refusal-by-editing-a-tiny-fraction-of-weights/). For how safeguards are tested against models that might try to get around them, see our explainer on [what AI control is](/articles/what-is-ai-control-why-labs-plan-for-models-that-might-try-to-subvert-them/), our guide to [chain-of-thought monitoring and how it fails](/articles/chain-of-thought-monitoring-what-it-can-catch-and-how-it-fails/), and our report on [METR's assessment of Anthropic's internal agent controls](/articles/metr-says-anthropic-internal-agents-could-plausibly-sabotage-oversight-without-being-caught/).
 
 ## Our view
 

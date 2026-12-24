@@ -77,7 +77,7 @@ Much of the value of chain of thought comes from humans being able to read it, t
 
 AISI says it has noticed "a trend of AI reasoning growing somewhat more difficult for humans to understand." GPT-6 Astra's raw reasoning traces "are markedly harder to understand than those of previous models." In later turns of agentic tasks, it "routinely drops the spaces between words", despite no obvious token-efficiency benefit, and uses an abbreviated, non-standard vocabulary and grammar. The content is usually recoverable, but only with substantial effort.
 
-The report suggests this may be a natural result of training models with [reinforcement learning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) for longer without pressure on their reasoning, and says it is not in itself evidence that any one developer has made worse trade-offs than another.
+The report suggests this may be a natural result of training models with [reinforcement learning](/articles/update-aware-reasoning-when-ai-models-think-about-their-own-training/) for longer without pressure on their reasoning, and says it is not in itself evidence that any one developer has made worse trade-offs than another. For a broader look at how this kind of oversight works, see our explainer on [chain-of-thought monitoring, what it can catch and how it fails](/articles/chain-of-thought-monitoring-what-it-can-catch-and-how-it-fails/).
 
 ## Finding 4: evading monitors that see only actions
 

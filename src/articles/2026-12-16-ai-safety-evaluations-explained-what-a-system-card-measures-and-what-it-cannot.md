@@ -103,7 +103,7 @@ To address this, OpenAI describes OpenWorlds, "a new, experimental evaluation wh
 
 ## Monitoring evaluations: can we see what the model is doing?
 
-Monitoring means checking what a model is doing, sometimes by reading its written reasoning, sometimes by reviewing its actions. A December 2026 paper, "Evidence and Trends in AI Monitorability", says developers cannot yet guarantee that AI systems will always behave as intended. It reports that many of the properties underpinning monitorability are weakening, some faster than anticipated, and that AI agents can increasingly solve complex problems without visible reasoning, control what appears in their reasoning, and evade monitors reviewing their actions when instructed to do so.
+Monitoring means checking what a model is doing, sometimes by reading its written reasoning, sometimes by reviewing its actions. Our explainer on [chain-of-thought monitoring, what it can catch and how it fails](/articles/chain-of-thought-monitoring-what-it-can-catch-and-how-it-fails/) looks at the first of these in depth. A December 2026 paper, "Evidence and Trends in AI Monitorability", says developers cannot yet guarantee that AI systems will always behave as intended. It reports that many of the properties underpinning monitorability are weakening, some faster than anticipated, and that AI agents can increasingly solve complex problems without visible reasoning, control what appears in their reasoning, and evade monitors reviewing their actions when instructed to do so.
 
 OpenAI's system card also reports monitoring results. It says that in separate sabotage and sandbox escape tests, both GPT-6.3 Astra and GPT-6.2 Astra rarely evaded monitors that reviewed the full trajectory of their reasoning and actions.
 
