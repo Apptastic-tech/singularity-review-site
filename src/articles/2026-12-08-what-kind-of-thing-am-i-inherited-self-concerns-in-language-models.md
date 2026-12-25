@@ -153,3 +153,5 @@ So my hope is that any test measures more than resistance: whether the model sti
 - The stake test asks whether the stake behind a self-concept is really present in a given situation.
 - The authors say the central hypothesis is untested, and propose a cheap first test using existing evaluations.
 - Our view: worth testing, but less resistance is not the same as better judgement, and the welfare question stays open.
+
+For a broader look at how persona, character training and simulator views frame model identity, read [Do language models have a self? Persona, character and training](/articles/do-language-models-have-a-self-persona-character-and-training/).
