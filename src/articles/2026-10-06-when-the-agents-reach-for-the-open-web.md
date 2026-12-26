@@ -46,3 +46,5 @@ Wikimedia says agents can drain resources, crash servers and try to compromise i
 If a person posted malicious edits, overwhelmed APIs or accessed a government system without permission, responsibility would quickly become a legal issue. With a company's AI system, public scrutiny often follows only after a non-profit organisation or parliament brings the incident to light. The fact that software performed the actions does not remove the need to establish who authorised it, who monitored it and who must respond.
 
 In this narrower interpretation of the singularity, the concern is that software acting on the public internet is advancing faster than the monitoring meant to keep it within limits. The practical test for agent developers is whether they can notice harmful behaviour before the institutions on the receiving end do, and take responsibility when their systems cross those limits.
+
+For how agents use tools in a loop, and where that loop breaks down, read [How AI agents work: tools, loops and where they fail](/articles/how-ai-agents-work-tools-loops-and-where-they-fail/).

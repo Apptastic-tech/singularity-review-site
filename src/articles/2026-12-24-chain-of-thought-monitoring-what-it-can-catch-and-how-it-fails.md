@@ -156,3 +156,5 @@ This is the editor's opinion, not a statement of fact.
 I think chain-of-thought monitoring is one of the most useful safety tools available today, precisely because it can show intent rather than only outcomes. I also think the evidence shows it should not be treated as a guarantee. Reasoning can be unfaithful, training can push it toward obscurity, and newer models appear able to do more without writing their reasoning down. My view is that monitoring works best as a layered practice, combining reasoning and actions, and that keeping chains of thought readable is a safety property worth protecting.
 
 *Information in this article was checked on 24 December 2026 against the sources linked above. Research findings and model properties can change as new models and studies are released.*
+
+For a look inside the model itself, read [What is mechanistic interpretability? Opening up a model's circuits](/articles/what-is-mechanistic-interpretability-opening-up-a-models-circuits/).

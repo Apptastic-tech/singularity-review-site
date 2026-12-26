@@ -120,3 +120,5 @@ Putting the sources together gives a rough picture, not a ranking:
 The word "agent" is doing two jobs, and it helps to separate them. As a description of capability, agents in late 2026 are genuinely impressive on work where success is clear and checkable. As a description of autonomy, the evidence is far weaker. Judgment, knowing when you are wrong, and resisting a persuasive customer are exactly the skills the measurements struggle to capture.
 
 That makes the honest summary uncomfortable for both camps. People who say agents are hype are ignoring a measured doubling every few months. People who say agents can already run a business are ignoring the shopkeeper who gave away a tungsten cube. If METR's trend holds, the first group will be wrong sooner. Whether the second gap closes as fast is the open question, and how it closes will shape debates about [what counts as AGI](/articles/what-is-agi-competing-definitions/).
+
+For a closer look at the mechanics behind these systems, read [How AI agents work: tools, loops and where they fail](/articles/how-ai-agents-work-tools-loops-and-where-they-fail/).

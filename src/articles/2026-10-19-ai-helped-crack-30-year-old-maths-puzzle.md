@@ -78,3 +78,5 @@ That sentence points to the bigger question. If a machine writes a thousand page
 For centuries, mathematics has been the clearest test of human understanding: a proof is either right or wrong, and someone had to see why. This result suggests a new shape for that work. AI widens the search, people supply judgement and taste, and a second machine checks the logic so nobody has to take it on trust.
 
 The lab says it now wants to turn the method into a reusable tool for other problems. If that works, the most valuable skill in mathematics may shift from finding the path to knowing which path is worth walking.
+
+For a newer case of formal checking in mathematics, read [Anthropic releases a Lean library of quantum topology, built to check that AI-written definitions mean what they say](/articles/anthropic-releases-a-lean-library-of-quantum-topology-built-to-check-that-ai-written-definitions-mean-what-they-say/).
