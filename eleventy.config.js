@@ -115,6 +115,13 @@ export default function (eleventyConfig) {
       `  <url><loc>${escapeXml(url)}</loc>${date ? `<lastmod>${date.slice(0, 10)}</lastmod>` : ""}</url>`);
     writeFileSync(path.join(outputDirectory, "sitemap.xml"), `<?xml version="1.0" encoding="utf-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("\n")}\n</urlset>\n`);
   });
+  // Wrap article tables in a scrollable frame so wide tables stay readable on small screens.
+  eleventyConfig.addTransform("wrapArticleTables", (content, outputPath) => {
+    if (typeof outputPath !== "string" || !outputPath.endsWith(".html")) return content;
+    if (!/[\\/]articles[\\/]/.test(outputPath) || content.includes('class="table-wrap"')) return content;
+    return content.replace(/<table(\s[^>]*)?>([\s\S]*?)<\/table>/g, (match) =>
+      `<div class="table-wrap" role="region" tabindex="0">${match}</div>`);
+  });
   eleventyConfig.addFilter("articleAds", insertArticleAds);
   eleventyConfig.addFilter("asset", assetUrl);
   eleventyConfig.addFilter("sentenceTitle", sentenceTitle);
