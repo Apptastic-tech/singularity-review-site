@@ -143,3 +143,9 @@ My view is that AGI is better treated as a family of thresholds than as a single
 The definition I would watch most closely is the least scientific one: the contract. When an expert panel decides whether AGI has been reached for commercial purposes, its reading of the word will shape public expectations far more than any paper. Readers should ask any AGI claim to name its definition, show its measurements and say who checked it. If it cannot do all three, it is a forecast, not a finding.
 
 For what lies beyond human-level generality, see our guides to [what superintelligence means across Bostrom, Legg and DeepMind](/articles/what-is-superintelligence-bostrom-legg-and-the-definitions-in-use/) and [the intelligence explosion argument, objections and 2025-2026 evidence](/articles/intelligence-explosion-explained-argument-objections-new-evidence/). For a concrete December 2026 engineering benchmark, see our report on [an AI agent writing its own chip-design tools from scratch](/articles/llm-agent-writes-chip-design-tools-from-scratch-beats-commercial-eda/).
+
+For a December 2026 test of whether AI can discover unfamiliar physics by experiment, see [scientists created 22 virtual universes to test AI's scientific abilities](/articles/scientists-created-22-virtual-universes-to-test-ais-scientific-abilities/).
+
+For how forecasters estimate when advanced AI will arrive, see [AI timelines: how forecasters and labs estimate, and where they disagree](/articles/ai-timelines-how-forecasters-and-labs-estimate-and-where-they-disagree/).
+
+For the history of a related term, see [the technological singularity: origin of the term and how it is used now](/articles/the-technological-singularity-origin-of-the-term-and-how-it-is-used-now/).

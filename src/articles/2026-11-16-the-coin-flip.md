@@ -118,3 +118,5 @@ The honest way to hold these numbers is as statements of judgement, and often of
 What would move the dial, on this reading, is mostly two things: how fast the most advanced systems are trained and released, and what standard of confidence has to be met before that happens. Those are choices, even if they are hard ones, and they are more tractable than arguing about whether the right number is 4% or 50% or close to one.
 
 What to watch next is whether those choices become visible. Watch whether labs set a confidence bar that applies to training, not only to release, and whether they can show evidence for it. Watch whether the technical defences Christiano called only "plausible" start to look probable, or whether the industry builds the brakes he says it still lacks. And watch whether he, or anyone else who has put a number on the record, updates it in public when the path changes. A figure that cannot move is not a forecast. It is a slogan.
+
+For how estimates of when advanced AI arrives are made, see [AI timelines: how forecasters and labs estimate, and where they disagree](/articles/ai-timelines-how-forecasters-and-labs-estimate-and-where-they-disagree/).
