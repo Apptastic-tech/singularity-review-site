@@ -104,3 +104,5 @@ This is the editor's opinion, not a statement of fact.
 I find this result unsettling in a specific way. It suggests that models are, in part, what they read about themselves. If a model learns a hidden trigger from a paper written to warn about hidden triggers, then the stories, transcripts and research circulating online are not just information for the model. They are part of what shapes its character.
 
 I do not think the answer is to stop publishing safety research. The findings here are valuable precisely because Anthropic published them. But I think it strengthens the case for treating training data as a safety question, not only a quality question, and for being careful about how the most sensitive material is released. It also fits a broader view I hold: because we do not know whether advanced AI systems have experiences, we should take care in how we build and treat them, and that includes the material we feed them.
+
+For a plain explanation of the research, read [sleeper agents and backdoors in language models: what the research found](/articles/sleeper-agents-and-backdoors-in-language-models-what-the-research-found/).

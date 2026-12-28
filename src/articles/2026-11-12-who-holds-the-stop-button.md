@@ -111,3 +111,5 @@ Third, every frontier lab should publish what OpenAI has now published: how fast
 So who should hold the stop button? Ideally nobody has to. The button should press itself when the evidence says so, and letting go of it should take a committee.
 
 *This is the editor's opinion. Quotes are linked to their sources; the timeline is OpenAI's own.*
+
+For the wider question, read [the shutdown problem: why an AI might resist being turned off, and the proposed fixes](/articles/the-shutdown-problem-why-an-ai-might-resist-being-turned-off-and-the-proposed-fixes/).

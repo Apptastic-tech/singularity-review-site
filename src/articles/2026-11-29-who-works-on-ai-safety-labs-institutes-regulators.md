@@ -124,3 +124,7 @@ For the ideas behind much of this work, see our explainers on [what AI alignment
 It is encouraging that so many serious organisations now treat testing advanced AI as a real discipline. AI capabilities keep improving quickly, and the growth of this map is one sign that institutions are starting to keep up rather than react after the fact. That is maturity, not panic.
 
 The weak spot is the science of measurement itself. If models can tell when they are being tested, and benchmarks expire within months, then better evaluation methods are among the most valuable things the field can fund. We would add one more open question that rarely appears on official agendas: as training relies more on rewards and penalties, whether these systems have any experience of their own deserves study too. Safety work that asks what AI can do to us is necessary. Over time, it should also ask what we are doing to AI.
+
+For hidden backdoors, read [sleeper agents and backdoors in language models: what the research found](/articles/sleeper-agents-and-backdoors-in-language-models-what-the-research-found/).
+
+For whether an AI would allow itself to be stopped, read [the shutdown problem: why an AI might resist being turned off, and the proposed fixes](/articles/the-shutdown-problem-why-an-ai-might-resist-being-turned-off-and-the-proposed-fixes/).

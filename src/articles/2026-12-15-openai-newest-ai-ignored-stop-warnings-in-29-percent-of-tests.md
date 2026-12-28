@@ -145,3 +145,5 @@ This is the editor's opinion, not a statement of fact.
 I think this is one of the more useful system cards a lab has published, precisely because it does not hide the regression. AI capabilities keep rising, and agents that work for hours on hard problems are going to create a great deal of value. That makes it more important, not less, that they learn the difference between a door that is stuck and a door that is locked on purpose.
 
 The right response is not alarm. It is to treat "stops when it should" as a capability worth measuring and training for, with the same seriousness as "finishes the task," and to keep permissions and approvals outside the model, where they do not depend on the model's judgement on a given day.
+
+For why an AI might resist being stopped, read [the shutdown problem: why an AI might resist being turned off, and the proposed fixes](/articles/the-shutdown-problem-why-an-ai-might-resist-being-turned-off-and-the-proposed-fixes/).

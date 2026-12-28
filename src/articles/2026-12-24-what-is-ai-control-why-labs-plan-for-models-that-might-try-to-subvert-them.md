@@ -169,3 +169,5 @@ This is the editor's opinion, not a statement of fact.
 I think control is valuable because it turns a hard question about a model's intentions into a more testable question about systems. We may not know what a model wants, but we can try to measure whether a red team can get past the safeguards. I also think the METR assessment of Anthropic shows why this matters in practice: gaps can exist in real monitoring systems even when a lab takes safety seriously. My view is that control should be treated as one layer among several, not as a substitute for alignment or careful evaluation.
 
 *Information in this article was checked on 24 December 2026 against the sources linked above. Research findings and lab practices can change as new work is published.*
+
+For hidden behaviour that survives safety training, read [sleeper agents and backdoors in language models: what the research found](/articles/sleeper-agents-and-backdoors-in-language-models-what-the-research-found/).
