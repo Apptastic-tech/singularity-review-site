@@ -131,3 +131,5 @@ Where the stakes are asymmetric and the cost is low, I think modest precautions 
 Readers who want the broader context could start with our explainers on [how large language models are trained](/articles/how-large-language-models-are-trained/) and on the [competing definitions of AGI](/articles/what-is-agi-competing-definitions/). The question here is different from capability: a system can be very capable without being conscious, and nothing in the sources above says capability alone settles it.
 
 For a closer look at the organisations, grants and empirical methods shaping this field, read [The model welfare research agenda: who funds it and what it measures](/articles/the-model-welfare-research-agenda-who-funds-it-and-what-it-measures/).
+
+We looked at one specific worry in [could training itself cause AI suffering?](/articles/could-training-itself-cause-ai-suffering-the-reinforcement-learning-question/) and at lessons from animal science in [animal consciousness research as a guide to thinking about AI](/articles/animal-consciousness-research-as-a-guide-to-thinking-about-ai/).

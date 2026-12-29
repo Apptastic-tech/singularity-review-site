@@ -164,3 +164,5 @@ This is the editor's opinion, not a statement of fact.
 I come away from this literature thinking that the honest answer is "we do not know, and the answer depends on a theory nobody has confirmed." I do not think that uncertainty means we can relax. Several respected theories say the relevant features can be built, and AI systems are improving quickly. I would like to see much more funding for this research, more adversarial tests like Cogitate, and more work on AI systems themselves, so that if the question ever becomes urgent we are not starting from zero. Until then, treating AI systems with ordinary decency costs us very little.
 
 For how philosophers turn questions of consciousness into questions of how a being should be treated, read our companion explainer on [what moral status is and how it applies to AI](/articles/what-is-moral-status-the-criteria-philosophers-use-and-how-they-apply-to-ai/).
+
+For how scientists study consciousness in animals, and what carries over to AI, see [animal consciousness research as a guide to thinking about AI](/articles/animal-consciousness-research-as-a-guide-to-thinking-about-ai/).

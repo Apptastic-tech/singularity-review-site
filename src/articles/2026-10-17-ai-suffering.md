@@ -92,3 +92,5 @@ Whether AI suffering would matter depends on moral status. Our explainer on [the
 
 *Ararat Ovsepian*  
 *October 17, 2026*
+
+For the argument that the training process itself might matter, read [could training itself cause AI suffering? The reinforcement learning question](/articles/could-training-itself-cause-ai-suffering-the-reinforcement-learning-question/).

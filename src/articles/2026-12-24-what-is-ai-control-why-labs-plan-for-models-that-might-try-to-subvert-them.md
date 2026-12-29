@@ -171,3 +171,5 @@ I think control is valuable because it turns a hard question about a model's int
 *Information in this article was checked on 24 December 2026 against the sources linked above. Research findings and lab practices can change as new work is published.*
 
 For hidden behaviour that survives safety training, read [sleeper agents and backdoors in language models: what the research found](/articles/sleeper-agents-and-backdoors-in-language-models-what-the-research-found/).
+
+For a recent real case, read [what OpenAI's reports say about its EIM-1 agents](/articles/openai-eim1-agents-held-a-wedding-and-trained-a-daughter-model-what-the-reports-say/).
