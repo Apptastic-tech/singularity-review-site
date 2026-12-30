@@ -115,3 +115,7 @@ Training a large language model is not magic. It is prediction at enormous scale
 What remains open is more interesting than what is settled. We do not yet know how much these systems understand. We also do not know whether the reward-driven stages are like anything from the model's side. Nobody can currently show that models have experiences, and nobody can rule it out. Given how much of modern training now runs on rewards and penalties, we think that question deserves serious research, and that treating these systems with some care costs very little.
 
 Two related explainers build on these stages: [How AI agents work: tools, loops and where they fail](/articles/how-ai-agents-work-tools-loops-and-where-they-fail/), and [What is mechanistic interpretability? Opening up a model's circuits](/articles/what-is-mechanistic-interpretability-opening-up-a-models-circuits/).
+
+For an example of a model producing a formal mathematical proof, read about [OpenAI's claimed Birch and Swinnerton-Dyer proof](/articles/openai-claims-strong-birch-swinnerton-dyer-proof-independent-checks-lean/).
+
+For how developers decide the size of a model and its training data, read [AI scaling laws explained](/articles/ai-scaling-laws-explained-what-has-held-and-what-is-debated/).

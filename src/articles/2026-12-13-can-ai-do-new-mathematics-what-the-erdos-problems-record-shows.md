@@ -134,3 +134,5 @@ I think 2026 will be remembered as the year AI started doing real mathematics. N
 I also think the mathematicians have the right instinct about what comes next. Disclose what the machine did. Keep proofs checkable by anyone. Treat understanding as the goal. If that becomes the norm, AI will not replace mathematicians. It will give more people, like Barreto, Price and van Doorn, a way into problems that used to be closed to them, and it will give professionals more time for the questions that matter. We explain [OpenAI's 722 maths papers in one day](/articles/openai-math-manuscripts-flood/) in a separate explainer.
 
 For a recent example of machines checking mathematical definitions, read [Anthropic releases a Lean library of quantum topology, built to check that AI-written definitions mean what they say](/articles/anthropic-releases-a-lean-library-of-quantum-topology-built-to-check-that-ai-written-definitions-mean-what-they-say/).
+
+For a later and broader claim, see [OpenAI's proposed proof of the strong Birch and Swinnerton-Dyer conjecture and the independent checks](/articles/openai-claims-strong-birch-swinnerton-dyer-proof-independent-checks-lean/).

@@ -118,3 +118,5 @@ This is the editor's opinion, not a statement of fact.
 I think readable reasoning is one of the most valuable safety properties AI systems have today. It gives people a window into why a system did something, which matters not only for catching problems but for understanding them afterwards.
 
 The report does not say that window has closed. It says it is narrowing. I think that is a good reason to treat legibility as something worth protecting while it is still available, and to ask for strong evidence before relying on other methods to replace it.
+
+To see where written model reasoning comes from, read [how reasoning models work: test-time compute and chains of thought](/articles/how-reasoning-models-work-test-time-compute-and-chains-of-thought/).

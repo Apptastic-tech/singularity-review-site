@@ -84,3 +84,5 @@ In our view, the release shows where the bottleneck in AI mathematics has moved.
 Two steps would help. Publishing the full record of the roughly 4,000 attempts, including failures, would let outsiders judge how selective the catalogue is. Separating fully formalised results from unconfirmed ones, as Townsend suggests, would tell readers which claims they can rely on today. Our conclusion is that a proof becomes part of mathematics only when people can read it, test it and build on it, and for most of these 722 manuscripts that work has only just begun.
 
 For a later project built around checking AI-written mathematics in Lean, read [Anthropic releases a Lean library of quantum topology, built to check that AI-written definitions mean what they say](/articles/anthropic-releases-a-lean-library-of-quantum-topology-built-to-check-that-ai-written-definitions-mean-what-they-say/).
+
+One later release from the same collection is [OpenAI's claimed proof of the strong Birch and Swinnerton-Dyer conjecture](/articles/openai-claims-strong-birch-swinnerton-dyer-proof-independent-checks-lean/).

@@ -158,3 +158,5 @@ I think chain-of-thought monitoring is one of the most useful safety tools avail
 *Information in this article was checked on 24 December 2026 against the sources linked above. Research findings and model properties can change as new models and studies are released.*
 
 For a look inside the model itself, read [What is mechanistic interpretability? Opening up a model's circuits](/articles/what-is-mechanistic-interpretability-opening-up-a-models-circuits/).
+
+Our beginner's guide to [how reasoning models work](/articles/how-reasoning-models-work-test-time-compute-and-chains-of-thought/) explains where chains of thought come from.

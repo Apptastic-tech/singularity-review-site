@@ -127,3 +127,5 @@ This is the editor's opinion, not a statement of fact.
 I do not see electricity as the wall that ends AI scaling. The numbers above describe a hard engineering and permitting problem being attacked with more money than almost any infrastructure problem in history, alongside efficiency gains measured in orders of magnitude. I expect capabilities to keep rising, and I expect energy to be one of the main stories of how that happens: new reactors, new storage and smarter grids, some of them designed with AI's help.
 
 The honest caveat is timing. Bottlenecks in turbines, transformers, memory and grid connections are real, and they could make the next few years slower and more uneven than the most bullish forecasts. Pacing set by physical infrastructure is not the same as a ceiling, and the difference matters for anyone trying to understand where this goes.
+
+To understand why AI developers seek more computing power in the first place, see [our explainer on AI scaling laws](/articles/ai-scaling-laws-explained-what-has-held-and-what-is-debated/).

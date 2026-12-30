@@ -130,3 +130,5 @@ One more point. [Reinforcement learning and how it trains language models](/arti
 ## What to take away
 
 The bitter lesson says general methods that use more computation have tended to beat built-in human knowledge. Sutton now argues that AI should learn from its own experience and goals rather than imitate human data, and he forecasts succession with stated assumptions. Brooks answers that human work moves rather than disappears, and that total cost matters. The debate is worth following because it asks what kind of learning gets us the most capable systems.
+
+For the quantitative research behind the growth of computing in AI, read [AI scaling laws explained](/articles/ai-scaling-laws-explained-what-has-held-and-what-is-debated/).
