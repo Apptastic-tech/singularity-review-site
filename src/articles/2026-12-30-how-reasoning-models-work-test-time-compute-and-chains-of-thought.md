@@ -8,8 +8,8 @@ summary: Reasoning models spend extra computation generating intermediate steps 
 description: Reasoning models generate intermediate steps before answering. Learn how chain-of-thought prompting led to models trained with reinforcement learning, and why their written reasoning can be hard to interpret.
 seoDescription: Reasoning models generate intermediate steps before answering. Learn how chain-of-thought prompting led to models trained with reinforcement learning, and why their written reasoning can be hard to interpret.
 hero: /images/articles/how-reasoning-models-work-test-time-compute-and-chains-of-thought.jpg
-heroAlt: ''
-heroCaption: ''
+heroAlt: "Two men concentrating over a chessboard as others watch"
+heroCaption: "Men playing chess in Kutaisi, Georgia, in 2014. Photo by Marcin Konsek (CC BY-SA 4.0, via Wikimedia Commons)."
 tags:
 - Reasoning models
 - Chain of thought

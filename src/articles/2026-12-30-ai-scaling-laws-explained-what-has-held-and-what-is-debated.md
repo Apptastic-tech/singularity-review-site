@@ -8,8 +8,8 @@ summary: Scaling laws are regular relationships between the resources used to tr
 description: Scaling laws describe how AI models improve as they grow. Learn what the Kaplan and Chinchilla studies found, why their conclusions differed, and what could influence further progress.
 seoDescription: Scaling laws describe how AI models improve as they grow. Learn what the Kaplan and Chinchilla studies found, why their conclusions differed, and what could influence further progress.
 hero: /images/articles/ai-scaling-laws-explained-what-has-held-and-what-is-debated.jpg
-heroAlt: ''
-heroCaption: ''
+heroAlt: "Rows of cabinets in the Summit supercomputer at Oak Ridge National Laboratory"
+heroCaption: "The Summit supercomputer at Oak Ridge National Laboratory. Photo by OLCF at ORNL (CC BY 2.0, via Wikimedia Commons)."
 tags:
 - Scaling laws
 - AI training

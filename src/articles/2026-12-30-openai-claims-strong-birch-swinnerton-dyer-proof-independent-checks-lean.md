@@ -8,8 +8,8 @@ summary: On 27 December 2026, OpenAI released manuscripts and a formal proof cla
 description: OpenAI released a proposed AI-generated proof of the strong Birch and Swinnerton-Dyer conjecture with a formal version in Lean. Here is what has been checked and what still needs human review.
 seoDescription: OpenAI released a proposed AI-generated proof of the strong Birch and Swinnerton-Dyer conjecture with a formal version in Lean. Here is what has been checked and what still needs human review.
 hero: /images/articles/openai-claims-strong-birch-swinnerton-dyer-proof-independent-checks-lean.jpg
-heroAlt: ''
-heroCaption: ''
+heroAlt: "The Mathematics building at the University of Waterloo"
+heroCaption: "A mathematics building at the University of Waterloo, where an independent check of the formal proof was run. Photo by Victor Vucicevich (CC BY-SA 3.0, via Wikimedia Commons)."
 tags:
 - OpenAI
 - Mathematics
