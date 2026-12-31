@@ -119,3 +119,7 @@ Two related explainers build on these stages: [How AI agents work: tools, loops 
 For an example of a model producing a formal mathematical proof, read about [OpenAI's claimed Birch and Swinnerton-Dyer proof](/articles/openai-claims-strong-birch-swinnerton-dyer-proof-independent-checks-lean/).
 
 For how developers decide the size of a model and its training data, read [AI scaling laws explained](/articles/ai-scaling-laws-explained-what-has-held-and-what-is-debated/).
+
+Researchers are also testing a more direct alternative to training: [AI agents that repair damaged models by rewriting their weights](/articles/ai-agents-repaired-damaged-models-by-rewriting-their-weights/).
+
+For a stage-by-stage breakdown, read [pretraining, fine-tuning and post-training explained](/articles/pretraining-fine-tuning-and-post-training-explained/).

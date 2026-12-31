@@ -148,3 +148,5 @@ Even as verifiable rewards and reasoning models grab headlines, most of human li
 RLHF was the breakthrough that showed large language models could be steered toward human intent at all. Its flaws, from sycophancy to proxy gaming, are not small bugs to patch once; they are reminders that any system trained to please evaluators will learn both what evaluators genuinely value and what merely looks impressive at a glance.
 
 *Information in this explainer was checked on 18 December 2026 against the primary papers cited above. Post-training pipelines continue to evolve rapidly across labs.*
+
+To see where human feedback fits among the other stages, read [pretraining, fine-tuning and post-training explained](/articles/pretraining-fine-tuning-and-post-training-explained/).

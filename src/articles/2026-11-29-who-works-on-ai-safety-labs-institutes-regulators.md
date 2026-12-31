@@ -128,3 +128,5 @@ The weak spot is the science of measurement itself. If models can tell when they
 For hidden backdoors, read [sleeper agents and backdoors in language models: what the research found](/articles/sleeper-agents-and-backdoors-in-language-models-what-the-research-found/).
 
 For whether an AI would allow itself to be stopped, read [the shutdown problem: why an AI might resist being turned off, and the proposed fixes](/articles/the-shutdown-problem-why-an-ai-might-resist-being-turned-off-and-the-proposed-fixes/).
+
+One long-running problem studied in this field is covered in [reward hacking and specification gaming](/articles/reward-hacking-and-specification-gaming-examples-from-ai-research/).

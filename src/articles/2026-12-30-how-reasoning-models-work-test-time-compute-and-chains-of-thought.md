@@ -153,3 +153,5 @@ The research described here measures performance and generated text. It shows th
 Reasoning models have changed what people expect from AI on difficult problems. Their development combines a simple idea, writing down intermediate steps, with training methods that reward successful problem solving. Understanding both the benefits and the limits makes it easier to interpret what these systems produce.
 
 We checked the sources for this article on 30 December 2026.
+
+Reasoning training builds on earlier stages of development, described in [pretraining, fine-tuning and post-training explained](/articles/pretraining-fine-tuning-and-post-training-explained/).

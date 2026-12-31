@@ -155,3 +155,5 @@ There is also a quieter question that sits outside engineering benchmarks. Moder
 Reinforcement learning is what turned language models from passive text predictors into goal-directed assistants and problem solvers. Pretraining supplies the broad map of human language and knowledge; reinforcement learning supplies the compass that steers which paths the model chooses to walk. Knowing whether a new model was shaped by human preference scores (RLHF) or by automatic outcome verifiers (RLVR) tells you both where its strengths will show up and what kinds of shortcuts to watch for.
 
 *Information in this explainer was checked on 18 December 2026 against the primary papers cited above. Post-training algorithms and terminology continue to evolve.*
+
+When the reward captures the wrong thing, training can produce [reward hacking and specification gaming](/articles/reward-hacking-and-specification-gaming-examples-from-ai-research/).

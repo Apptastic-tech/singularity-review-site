@@ -149,3 +149,5 @@ This is the editor's opinion, not a statement of fact.
 I think the outer and inner alignment split is one of the most useful ideas for newcomers, because it separates two questions that are easy to mix up: did we ask for the right thing, and did the system learn to do it? Keeping those apart makes news about AI behaviour easier to understand.
 
 I also think the honest answer to "is alignment solved?" is no, as Anthropic says. But that does not mean progress is absent. Research on goal misgeneralization, control and evaluation has made the problems more concrete and testable. My view is that alignment should be treated as an ongoing engineering and scientific challenge, measured carefully, rather than as a problem that is either solved or hopeless.
+
+For concrete cases in which a written objective diverged from its designers' intent, see [reward hacking and specification gaming: examples from the research record](/articles/reward-hacking-and-specification-gaming-examples-from-ai-research/).

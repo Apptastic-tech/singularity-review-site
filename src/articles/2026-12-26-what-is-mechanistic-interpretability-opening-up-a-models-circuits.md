@@ -158,3 +158,5 @@ This is the editor's opinion, not a statement of fact.
 I think mechanistic interpretability is best understood as a young science of parts. It has found real structure inside models, and tools such as sparse autoencoders and attribution graphs have made some of that structure visible. But the researchers' own caveats matter: labels can be wrong, explanations cover only part of the computation, and results on one example may not generalize. I find it encouraging that the papers state these limits plainly, because that is what lets readers judge how much weight to give a striking finding.
 
 *Information in this article was checked on 26 December 2026 against the sources linked above. Interpretability methods, research priorities and published results can change as new work appears.*
+
+A December 2026 study tested whether AI agents could act on what they find inside a model; see [how AI agents repaired damaged models by rewriting their weights](/articles/ai-agents-repaired-damaged-models-by-rewriting-their-weights/).

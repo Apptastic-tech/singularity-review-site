@@ -127,3 +127,5 @@ This is the editor's opinion, not a statement of fact.
 I find the result striking for what it says about AI doing research on AI. An AI model was given tools to inspect another model and, without training, found a smaller edit than an existing automated tool. That is a capability worth watching, whether it is used to improve models or to weaken their safeguards.
 
 I also think the Fool's Gold result is the more interesting half. It suggests that safety for open-weight models may need layers that survive even when refusal is removed. That does not make open models unsafe by default, but it does mean that the safety of a released model cannot be judged only by how it behaves on the day it is released.
+
+A later preprint examined the repair side of the same capability, reporting that [AI agents repaired damaged models by rewriting their weights](/articles/ai-agents-repaired-damaged-models-by-rewriting-their-weights/).
