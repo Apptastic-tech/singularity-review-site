@@ -130,3 +130,5 @@ For hidden backdoors, read [sleeper agents and backdoors in language models: wha
 For whether an AI would allow itself to be stopped, read [the shutdown problem: why an AI might resist being turned off, and the proposed fixes](/articles/the-shutdown-problem-why-an-ai-might-resist-being-turned-off-and-the-proposed-fixes/).
 
 One long-running problem studied in this field is covered in [reward hacking and specification gaming](/articles/reward-hacking-and-specification-gaming-examples-from-ai-research/).
+
+For one of the most common practical methods these groups use, see [red teaming AI models: who does it, what they find and what is made public](/articles/red-teaming-ai-models-who-does-it-what-they-find-and-what-is-made-public/).

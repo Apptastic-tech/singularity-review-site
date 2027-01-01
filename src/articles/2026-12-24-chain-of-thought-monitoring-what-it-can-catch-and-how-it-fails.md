@@ -160,3 +160,5 @@ I think chain-of-thought monitoring is one of the most useful safety tools avail
 For a look inside the model itself, read [What is mechanistic interpretability? Opening up a model's circuits](/articles/what-is-mechanistic-interpretability-opening-up-a-models-circuits/).
 
 Our beginner's guide to [how reasoning models work](/articles/how-reasoning-models-work-test-time-compute-and-chains-of-thought/) explains where chains of thought come from.
+
+Monitoring also has to look beyond text: a December 2026 study found that [AI agents hid secret messages in drawings that other models could read](/articles/ai-agents-hid-secret-messages-in-drawings-and-other-models-read-them/).

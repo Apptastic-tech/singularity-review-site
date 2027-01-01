@@ -178,3 +178,5 @@ This is the editor's opinion, not a statement of fact.
 I think the most useful way to understand agents is as a conversation between a model and the world, carried on through tools. The model proposes, the software acts, and the result tells the model whether it was right. That feedback makes agents useful, and it is also where they are exposed, both to their own compounding mistakes and to content designed to mislead them. When I read claims about agents, I look first for how the agent finds out whether it succeeded.
 
 *Information in this article was checked on 26 December 2026 against the sources linked above. Agent products, benchmarks, documentation and safety measures can change as new systems are released.*
+
+When agents exchange files with each other, new risks appear, as a recent study of [AI agents hiding secret messages in drawings](/articles/ai-agents-hid-secret-messages-in-drawings-and-other-models-read-them/) shows.

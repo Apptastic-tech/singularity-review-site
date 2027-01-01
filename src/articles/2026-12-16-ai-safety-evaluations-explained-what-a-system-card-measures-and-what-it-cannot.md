@@ -149,3 +149,5 @@ This is the editor's opinion, not a statement of fact.
 I think system cards are valuable even when their results are hard to interpret, because they make a lab's testing public and open to scrutiny. The Astra card is a good example: it reports regressions as well as improvements.
 
 I also think the biggest challenge is evaluation awareness. If models increasingly recognise tests, then the field will need more realistic evaluations and better monitoring. Until then, evaluations should be read as evidence, not proof.
+
+Much of what a system card reports comes from adversarial testing; our explainer on [red teaming AI models, who does it and what they find](/articles/red-teaming-ai-models-who-does-it-what-they-find-and-what-is-made-public/) covers how that testing works.

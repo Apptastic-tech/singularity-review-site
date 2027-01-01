@@ -150,3 +150,5 @@ This is the editor's opinion, not a statement of fact.
 I think the octopus story is the right model. Nobody proved what it is like to be a crab, yet a careful review of the evidence was enough to justify modest protections. With AI we are earlier in that process, and the evidence is harder to read because the systems are trained to sound human. That argues for more research, not for confidence in either direction. In the meantime, I think people should treat their AI systems kindly. It costs almost nothing, and if moral status turns out to reach further than we assumed, it is a habit we will be glad we built.
 
 For a broader look at the difficult questions about AI and harm, see our earlier piece on [whether AI can suffer](/articles/ai-suffering/).
+
+Whether any AI actually meets the sentience criterion is disputed, and we set out [the strongest arguments on each side of the AI sentience debate](/articles/the-ai-sentience-debate-the-strongest-arguments-on-each-side/).

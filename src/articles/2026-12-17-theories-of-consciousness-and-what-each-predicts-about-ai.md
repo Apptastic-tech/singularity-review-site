@@ -166,3 +166,5 @@ I come away from this literature thinking that the honest answer is "we do not k
 For how philosophers turn questions of consciousness into questions of how a being should be treated, read our companion explainer on [what moral status is and how it applies to AI](/articles/what-is-moral-status-the-criteria-philosophers-use-and-how-they-apply-to-ai/).
 
 For how scientists study consciousness in animals, and what carries over to AI, see [animal consciousness research as a guide to thinking about AI](/articles/animal-consciousness-research-as-a-guide-to-thinking-about-ai/).
+
+For how these theories feed into the wider argument, see [the AI sentience debate: the strongest arguments on each side](/articles/the-ai-sentience-debate-the-strongest-arguments-on-each-side/).
