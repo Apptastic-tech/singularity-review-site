@@ -141,3 +141,5 @@ This is the editor's opinion, not a statement of fact.
 I think AlphaFold Kinome is a good example of AI accelerating science in the way that matters: by turning an impossibly large search into a short list worth testing. The live-cell yeast experiment is the part I find most convincing, because it is a prediction that met reality and held. We explain [how large language models are trained](/articles/how-large-language-models-are-trained/) in a separate explainer.
 
 The authors deserve credit for stating the limits so clearly. A tool like this is most valuable when people use it as intended, as a source of strong hypotheses with honest confidence scores, and not as a substitute for the experiment that still has the final word.
+
+For the wider history of these methods, see [how AI is used in scientific discovery](/articles/how-ai-is-used-in-scientific-discovery-alphafold-maths-and-materials/).

@@ -123,3 +123,7 @@ For how developers decide the size of a model and its training data, read [AI sc
 Researchers are also testing a more direct alternative to training: [AI agents that repair damaged models by rewriting their weights](/articles/ai-agents-repaired-damaged-models-by-rewriting-their-weights/).
 
 For a stage-by-stage breakdown, read [pretraining, fine-tuning and post-training explained](/articles/pretraining-fine-tuning-and-post-training-explained/).
+
+AI also learns through trial and error outside language tasks. One recent example is [MIT's use of AI to arrange defects in simulated superconductors](/articles/mit-ai-designed-defects-in-simulated-superconductors-to-carry-more-current/).
+
+Training determines what a model learns, while each conversation supplies a separate working set of information. See [tokens, context windows and memory](/articles/tokens-context-windows-and-memory-what-an-ai-model-actually-sees/) for what a model sees when it answers.

@@ -157,3 +157,5 @@ Reinforcement learning is what turned language models from passive text predicto
 *Information in this explainer was checked on 18 December 2026 against the primary papers cited above. Post-training algorithms and terminology continue to evolve.*
 
 When the reward captures the wrong thing, training can produce [reward hacking and specification gaming](/articles/reward-hacking-and-specification-gaming-examples-from-ai-research/).
+
+Reinforcement learning is also applied to physical design: [MIT researchers used it to arrange defects in simulated superconductors](/articles/mit-ai-designed-defects-in-simulated-superconductors-to-carry-more-current/).

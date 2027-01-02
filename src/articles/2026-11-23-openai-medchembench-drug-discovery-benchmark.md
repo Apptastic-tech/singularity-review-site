@@ -84,3 +84,5 @@ An independent review, published in the journal Pharmaceuticals on 26 August 202
 MedChemBench should be read as a skills test, not as a discovery claim. It is a genuine attempt to grade the parts of medicinal chemistry that are more than structure naming: reading a case, keeping the molecule's identity straight, and making a choice under competing constraints. The official scores suggest that today's strongest models, at least inside OpenAI's own family, are becoming reliable at the first of those tasks and remain clearly limited at the last.
 
 That is not a reason to dismiss the work. It is a reason to keep the title question open. A model that can reconstruct an 18-atom ring and still score about half marks on what to synthesise next is closer to a careful reading assistant than to a chemist. OpenAI has not claimed otherwise. The useful public service of the launch is that it measured the gap, and then described it.
+
+Our explainer on [how AI is used in scientific discovery](/articles/how-ai-is-used-in-scientific-discovery-alphafold-maths-and-materials/) places drug research alongside other scientific uses of AI.

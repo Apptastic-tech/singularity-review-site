@@ -136,3 +136,5 @@ I also think the mathematicians have the right instinct about what comes next. D
 For a recent example of machines checking mathematical definitions, read [Anthropic releases a Lean library of quantum topology, built to check that AI-written definitions mean what they say](/articles/anthropic-releases-a-lean-library-of-quantum-topology-built-to-check-that-ai-written-definitions-mean-what-they-say/).
 
 For a later and broader claim, see [OpenAI's proposed proof of the strong Birch and Swinnerton-Dyer conjecture and the independent checks](/articles/openai-claims-strong-birch-swinnerton-dyer-proof-independent-checks-lean/).
+
+Mathematics is one of several fields where these tools are changing research. Our overview of [AI in scientific discovery](/articles/how-ai-is-used-in-scientific-discovery-alphafold-maths-and-materials/) also covers proteins, materials and chemistry.
